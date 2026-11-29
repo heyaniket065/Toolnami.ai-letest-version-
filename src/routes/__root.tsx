@@ -272,23 +272,6 @@ function RootComponent() {
         cfAsync: true,
       },
       {
-        id: "monetag-12135298",
-        src: "https://nap5k.com/tag.min.js",
-        zone: "12135298",
-        cfAsync: false,
-      },
-      {
-        id: "monetag-302710",
-        src: "https://quge5.com/88/tag.min.js",
-        zone: "302710",
-        cfAsync: true,
-      },
-      {
-        id: "adsterra-1",
-        src: "https://afders.org/1/811997a2355635c0cfbd69d2520e0378",
-        cfAsync: true,
-      },
-      {
         id: "adsterra-14",
         src: "https://bicea.org/14/5d57bbb8b2677d31093ab9c469ab0f9b",
         cfAsync: true,

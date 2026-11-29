@@ -19,6 +19,9 @@ export const SITE_GLOBAL_KEYWORDS = [
   "browser tools no signup",
   "autocastify youtube automation",
   "google drive to youtube auto uploader",
+  "xphantor studio",
+  "youtube automation ai studio",
+  "bulk youtube seo tags",
 ];
 
 export const EXTRA_TOOL_KEYWORDS: Record<string, string[]> = {
@@ -663,6 +666,20 @@ export const EXTRA_TOOL_KEYWORDS: Record<string, string[]> = {
     "bulk youtube video uploader scheduler",
     "youtube creator automation studio",
     "ai youtube workflow automation",
+  ],
+  "xphantor-studio": [
+    "xphantor studio",
+    "xphantor ai studio",
+    "xphantor.ai.studio",
+    "google drive to youtube auto uploader",
+    "youtube automation ai studio",
+    "ai youtube metadata seo studio",
+    "bulk youtube auto tags tool",
+    "youtube library seo tag scanner",
+    "ai youtube comment replies bulk",
+    "youtube community management automation",
+    "youtube upload queue history tracker",
+    "auto post videos from google drive to youtube",
   ],
 };
 

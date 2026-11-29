@@ -89,11 +89,21 @@ export type CompleteTool = {
   badge: {
     label: string;
     icon: string;
-    tone: "trending" | "popular" | "hot" | "new" | "featured" | "fast" | "top" | "recommended";
+    tone:
+      | "trending"
+      | "popular"
+      | "hot"
+      | "new"
+      | "featured"
+      | "fast"
+      | "top"
+      | "recommended"
+      | "unavailable";
   };
   image: string;
   baseUses: number;
   isFeatured: boolean;
+  isUnavailable?: boolean;
   keywords: string[];
   seoTitle: string;
   seoDescription: string;
@@ -3585,37 +3595,28 @@ export const COMPLETE_TOOLS: CompleteTool[] = [
     category: "ai",
     categoryLabel: "AI Tools",
     summary:
-      "Automate YouTube titles, descriptions, SEO tags, and auto-post videos straight from Google Drive folders.",
+      "Currently unavailable — please try our upgraded flagship tool, Xphantor Studio, instead.",
     technicalDescription:
-      "AutoCastify (autocastify.ai.studio) is a dedicated YouTube creator automation suite that connects directly with your Google Drive folders to automatically publish and schedule videos to YouTube while generating high-CTR titles, keyword-rich descriptions, hashtags, and SEO metadata using AI.",
+      "AutoCastify is currently unavailable. For automated Google Drive to YouTube publishing, AI metadata generation, bulk channel SEO tags, AI comment replies, and upload queue tracking, please use our upgraded flagship tool, Xphantor Studio.",
     howToSteps: [
-      "Click Open AutoCastify to launch https://autocastify.ai.studio in a new tab.",
-      "Connect your Google Drive video folder and authorize your YouTube channel.",
-      "Let AutoCastify's AI generate click-worthy titles, SEO descriptions, and ranking tags automatically.",
-      "Enable hands-free auto-posting so new videos in your Drive folder publish straight to YouTube.",
+      "AutoCastify is currently offline / temporarily unavailable.",
+      "Open Xphantor Studio from the notice above for upgraded YouTube automation & AI SEO.",
     ],
     faqs: [
       {
-        q: "What does AutoCastify do for YouTube creators?",
-        a: "AutoCastify streamlines end-to-end YouTube publishing: it uses AI to write optimized titles, descriptions, and SEO tags, and automatically uploads videos from a Google Drive folder directly to your YouTube channel.",
+        q: "Is AutoCastify currently available?",
+        a: "No, AutoCastify is currently unavailable. Please try our upgraded flagship tool, Xphantor Studio, instead.",
       },
       {
-        q: "Can AutoCastify automatically upload videos from a Google Drive folder to YouTube?",
-        a: "Yes. Once you connect your Google Drive folder in AutoCastify, videos placed in that folder can be automatically queued, optimized with AI metadata, and posted directly to YouTube without manual downloads or uploads.",
-      },
-      {
-        q: "Does AutoCastify help with YouTube SEO, titles, and descriptions?",
-        a: "Yes. AutoCastify generates search-optimized YouTube titles, structured video descriptions, tags, and hashtags designed to boost click-through rate (CTR) and organic discovery.",
-      },
-      {
-        q: "Where can I access AutoCastify?",
-        a: "You can launch AutoCastify directly at https://autocastify.ai.studio using the Open AutoCastify button on this page.",
+        q: "What should I use instead of AutoCastify?",
+        a: "We recommend Xphantor Studio — our upgraded flagship YouTube Automation & AI Studio featuring Google Drive to YouTube Auto-Posting, AI Metadata & SEO Studio, Bulk Auto-Tags, AI Comment Replies, and Upload Queue Tracking.",
       },
     ],
-    badge: { label: "Hot • Trending", icon: "🔥", tone: "hot" },
+    badge: { label: "Currently Unavailable", icon: "⏸️", tone: "unavailable" },
     image: "/assets/tools/3d-autocastify.jpg",
     baseUses: 38450,
-    isFeatured: true,
+    isFeatured: false,
+    isUnavailable: true,
     keywords: [
       "autocastify",
       "autocastify ai studio",
@@ -3627,10 +3628,68 @@ export const COMPLETE_TOOLS: CompleteTool[] = [
       "youtube seo optimizer",
       "youtube shorts auto uploader",
     ],
-    seoTitle:
-      "AutoCastify — Free AI YouTube Automation, Drive Auto-Uploader & SEO Studio | ToolNami",
+    seoTitle: "AutoCastify — Currently Unavailable (Try Xphantor Studio) | ToolNami",
     seoDescription:
-      "Automate your entire YouTube channel with AutoCastify: auto-publish videos directly from Google Drive folders and generate viral AI titles, descriptions, tags, and SEO metadata.",
+      "AutoCastify is currently unavailable. Try our upgraded flagship YouTube Automation & AI Studio, Xphantor Studio, on ToolNami.",
+  },
+  {
+    id: 102,
+    slug: "xphantor-studio",
+    to: "/tools/xphantor-studio",
+    title: "Xphantor Studio",
+    category: "ai",
+    categoryLabel: "YouTube Automation & AI Studio",
+    summary: "All-in-One Google Drive to YouTube Auto-Uploader, AI Metadata & Bulk SEO Studio.",
+    technicalDescription:
+      "Xphantor Studio (xphantor.ai.studio) is an all-in-one AI-powered workspace that connects Google Drive directly with YouTube to automate your entire video publishing and channel management workflow — including Drive-to-YouTube auto-posting, AI metadata & SEO generation, bulk auto-tags, AI comment replies, and unified upload queue tracking.",
+    howToSteps: [
+      "Click Open Xphantor Studio to launch https://xphantor.ai.studio in a new tab.",
+      "Connect your Google Drive video folders and link your YouTube channel.",
+      "Generate high-CTR AI titles, structured descriptions, bulk channel SEO tags, and brand-aligned AI comment replies.",
+      "Publish or queue videos straight from Google Drive to YouTube and monitor live upload logs.",
+    ],
+    faqs: [
+      {
+        q: "What can I automate with Xphantor Studio?",
+        a: "Xphantor Studio automates Google Drive to YouTube video uploads, AI title/description/hashtag generation, bulk YouTube library SEO tagging, AI-powered comment replies, and upload queue & history tracking.",
+      },
+      {
+        q: "Does Xphantor Studio upload videos directly from Google Drive without downloading?",
+        a: "Yes. You can select videos directly from your connected Google Drive folders and publish or queue them straight to YouTube with zero manual downloading or re-uploading.",
+      },
+      {
+        q: "How does Bulk Auto-Tags & Channel SEO work?",
+        a: "Xphantor Studio scans your existing YouTube library, identifies videos with missing or low-performing tags, and applies AI-optimized SEO tags in bulk with a single click.",
+      },
+      {
+        q: "Can Xphantor Studio reply to YouTube comments automatically?",
+        a: "Yes. Its AI Comment Replies & Community Management feature syncs recent YouTube comments and lets you generate or auto-post brand-aligned AI replies in bulk.",
+      },
+      {
+        q: "Where can I open Xphantor Studio?",
+        a: "Click the Open Xphantor Studio button on this page to go directly to https://xphantor.ai.studio.",
+      },
+    ],
+    badge: { label: "Hot • Trending", icon: "🔥", tone: "hot" },
+    image: "/assets/tools/3d-xphantor-studio.jpg",
+    baseUses: 42800,
+    isFeatured: true,
+    keywords: [
+      "xphantor studio",
+      "xphantor ai studio",
+      "youtube automation ai studio",
+      "google drive to youtube auto uploader",
+      "youtube ai metadata generator",
+      "bulk youtube seo tags",
+      "youtube auto tags optimizer",
+      "ai youtube comment replies",
+      "youtube upload queue tracker",
+      "youtube community management ai",
+    ],
+    seoTitle:
+      "Xphantor Studio — Google Drive to YouTube Auto-Uploader, AI Metadata & Bulk SEO | ToolNami",
+    seoDescription:
+      "Automate your entire YouTube channel with Xphantor Studio: Google Drive to YouTube auto-posting, AI titles & descriptions, bulk SEO tags, AI comment replies, and upload queue tracking.",
   },
 ];
 
@@ -3675,6 +3734,11 @@ export const SLUG_ALIASES: Record<string, string> = {
   "youtube-automation": "autocastify-youtube-automation",
   "drive-to-youtube": "autocastify-youtube-automation",
   "youtube-auto-uploader": "autocastify-youtube-automation",
+  xphantor: "xphantor-studio",
+  "xphantor-ai": "xphantor-studio",
+  "xphantor-youtube-automation": "xphantor-studio",
+  "youtube-bulk-seo": "xphantor-studio",
+  "youtube-comment-ai": "xphantor-studio",
 };
 
 // Also register aliases directly into lookup map

@@ -2,6 +2,8 @@ import { createContext, useCallback, useContext, useEffect, useState, type React
 import {
   onAuthStateChanged,
   signInWithPopup,
+  signInWithRedirect,
+  getRedirectResult,
   signInWithEmailAndPassword,
   createUserWithEmailAndPassword,
   sendPasswordResetEmail,
@@ -18,7 +20,6 @@ import {
   onSnapshot,
   deleteDoc,
   addDoc,
-  serverTimestamp,
   query,
   orderBy,
   limit,
@@ -26,7 +27,6 @@ import {
 import { useNavigate } from "@tanstack/react-router";
 import { toast } from "sonner";
 import { auth, db, googleProvider } from "@/lib/firebase";
-import { handleFirestoreError, OperationType } from "@/lib/firestore-errors";
 
 export type Profile = {
   id: string;
@@ -132,9 +132,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         });
         setProfile(newProfile);
       }
-    } catch (err) {
-      console.error("Failed to sync user profile with Firestore:", err);
-      // Fallback local profile for UI grace, but log/handle structured error
+    } catch {
+      // Fallback gracefully to Firebase Auth profile when Firestore is not yet enabled or restricted
       setProfile({
         id: firebaseUser.uid,
         email: firebaseUser.email,
@@ -142,16 +141,21 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         avatar_url: firebaseUser.photoURL || null,
         theme_preference: "system",
       });
-      try {
-        handleFirestoreError(err, OperationType.WRITE, `users/${firebaseUser.uid}`);
-      } catch {
-        // Handled gracefully with local fallback profile
-      }
     }
   }, []);
 
-  // Subscribe to Firebase Auth state changes
+  // Complete any pending Google Redirect Sign-In & subscribe to Firebase Auth state changes
   useEffect(() => {
+    void getRedirectResult(auth)
+      .then((cred) => {
+        if (cred?.user) {
+          toast.success(`Signed in as ${cred.user.displayName || cred.user.email}!`);
+        }
+      })
+      .catch(() => {
+        // Ignore redirect check errors when not returning from redirect
+      });
+
     const unsubscribe = onAuthStateChanged(auth, async (currentUser) => {
       setUser(currentUser);
       if (currentUser) {
@@ -171,7 +175,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!user) return;
     try {
-      const favsPath = `users/${user.uid}/favorites`;
       const favsCol = collection(db, "users", user.uid, "favorites");
       const unsubscribe = onSnapshot(
         favsCol,
@@ -187,18 +190,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
           });
           setFavorites(items);
         },
-        (err) => {
-          console.warn("Firestore favorites listener notice:", err);
-          try {
-            handleFirestoreError(err, OperationType.GET, favsPath);
-          } catch {
-            // Prevent uncaught listener exception from freezing UI
-          }
+        () => {
+          // Keep UI smooth if Firestore rules/database are still being configured
         },
       );
       return () => unsubscribe();
-    } catch (e) {
-      console.warn("Failed to attach favorites listener:", e);
+    } catch {
+      // Ignore listener init errors
     }
   }, [user]);
 
@@ -206,7 +204,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     if (!user) return;
     try {
-      const histPath = `users/${user.uid}/history`;
       const histCol = collection(db, "users", user.uid, "history");
       const q = query(histCol, orderBy("runAt", "desc"), limit(25));
       const unsubscribe = onSnapshot(
@@ -224,30 +221,40 @@ export function AuthProvider({ children }: { children: ReactNode }) {
           });
           setHistory(items);
         },
-        (err) => {
-          console.warn("Firestore history listener notice:", err);
-          try {
-            handleFirestoreError(err, OperationType.GET, histPath);
-          } catch {
-            // Prevent uncaught listener exception from freezing UI
-          }
+        () => {
+          // Keep UI smooth if Firestore rules/database are still being configured
         },
       );
       return () => unsubscribe();
-    } catch (e) {
-      console.warn("Failed to attach history listener:", e);
+    } catch {
+      // Ignore listener init errors
     }
   }, [user]);
 
-  // Google Sign In
+  // Google Sign In (Popup with automatic Redirect fallback if popups are blocked)
   const signInWithGoogle = useCallback(async () => {
     try {
       const cred = await signInWithPopup(auth, googleProvider);
       toast.success(`Signed in as ${cred.user.displayName || cred.user.email}!`);
       await syncUserProfile(cred.user);
     } catch (err: unknown) {
-      console.error("Google Sign-In error:", err);
       const fbErr = getFirebaseError(err);
+      if (fbErr.code === "auth/popup-blocked") {
+        toast.info("Popup blocked — redirecting to Google Sign-In...");
+        await signInWithRedirect(auth, googleProvider);
+        return;
+      }
+      if (fbErr.code === "auth/unauthorized-domain") {
+        const host = typeof window !== "undefined" ? window.location.hostname : "this domain";
+        toast.error(
+          `Add "${host}" to Authorized Domains in Firebase Console → Authentication → Settings.`,
+        );
+        throw err;
+      }
+      if (fbErr.code === "auth/operation-not-allowed") {
+        toast.error("Please enable Google Sign-In in Firebase Console → Authentication.");
+        throw err;
+      }
       if (fbErr.code !== "auth/popup-closed-by-user") {
         toast.error(fbErr.message || "Google Sign-In failed. Please try again.");
       }
@@ -318,17 +325,17 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       if (!user) return;
       const cleanName = name.trim();
       await firebaseUpdateProfile(user, { displayName: cleanName });
+      setProfile((prev) => (prev ? { ...prev, display_name: cleanName } : null));
       const userRef = doc(db, "users", user.uid);
       try {
         await updateDoc(userRef, {
           displayName: cleanName,
           updatedAt: new Date().toISOString(),
         });
-        setProfile((prev) => (prev ? { ...prev, display_name: cleanName } : null));
-        toast.success("Profile updated.");
-      } catch (err) {
-        handleFirestoreError(err, OperationType.UPDATE, `users/${user.uid}`);
+      } catch {
+        // Firebase Auth profile already updated; Firestore sync skipped if not yet configured
       }
+      toast.success("Profile updated.");
     },
     [user],
   );
@@ -337,15 +344,15 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const updateThemePreference = useCallback(
     async (themePref: string) => {
       if (!user) return;
+      setProfile((prev) => (prev ? { ...prev, theme_preference: themePref } : null));
       const userRef = doc(db, "users", user.uid);
       try {
         await updateDoc(userRef, {
           themePreference: themePref,
           updatedAt: new Date().toISOString(),
         });
-        setProfile((prev) => (prev ? { ...prev, theme_preference: themePref } : null));
-      } catch (err) {
-        handleFirestoreError(err, OperationType.UPDATE, `users/${user.uid}`);
+      } catch {
+        // Keep local preference updated cleanly
       }
     },
     [user],
@@ -358,10 +365,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         toast.info("Please sign in to save favorite tools.");
         return false;
       }
-      const favPath = `users/${user.uid}/favorites/${toolSlug}`;
+      const existing = favorites.find((f) => f.toolSlug === toolSlug);
       try {
         const favDocRef = doc(db, "users", user.uid, "favorites", toolSlug);
-        const existing = favorites.find((f) => f.toolSlug === toolSlug);
         if (existing) {
           await deleteDoc(favDocRef);
           toast.success(`Removed ${toolTitle} from favorites`);
@@ -375,9 +381,20 @@ export function AuthProvider({ children }: { children: ReactNode }) {
           toast.success(`Saved ${toolTitle} to favorites!`);
           return true;
         }
-      } catch (err) {
-        console.error("Error toggling favorite:", err);
-        handleFirestoreError(err, OperationType.WRITE, favPath);
+      } catch {
+        // Optimistic local fallback if Firestore rules are pending
+        if (existing) {
+          setFavorites((prev) => prev.filter((f) => f.toolSlug !== toolSlug));
+          toast.success(`Removed ${toolTitle} from favorites`);
+          return false;
+        } else {
+          setFavorites((prev) => [
+            ...prev,
+            { id: toolSlug, toolSlug, toolTitle, addedAt: new Date().toISOString() },
+          ]);
+          toast.success(`Saved ${toolTitle} to favorites!`);
+          return true;
+        }
       }
     },
     [user, favorites],
@@ -394,7 +411,6 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   const recordToolHistory = useCallback(
     async (toolSlug: string, toolTitle: string, summary: string = "Executed tool") => {
       if (!user) return;
-      const histPath = `users/${user.uid}/history`;
       try {
         const histCol = collection(db, "users", user.uid, "history");
         await addDoc(histCol, {
@@ -403,13 +419,8 @@ export function AuthProvider({ children }: { children: ReactNode }) {
           summary,
           runAt: new Date().toISOString(),
         });
-      } catch (err) {
-        console.warn("Failed to record tool history in Firestore:", err);
-        try {
-          handleFirestoreError(err, OperationType.CREATE, histPath);
-        } catch {
-          // Non-critical background history write; prevent uncaught exception
-        }
+      } catch {
+        // Non-critical background history write; keep UI clean
       }
     },
     [user],

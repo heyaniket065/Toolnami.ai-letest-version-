@@ -6,8 +6,10 @@ const pdfCompressorImg = "/assets/tools/3d-pdf-compressor.png";
 const pdfMergeImg = "/assets/tools/3d-pdf-merge.png";
 const qrCodeImg = "/assets/tools/3d-qr-code-generator.png";
 const autoCastifyImg = "/assets/tools/3d-autocastify.jpg";
+const xphantorStudioImg = "/assets/tools/3d-xphantor-studio.jpg";
 
 export type LiveToolSlug =
+  | "xphantor-studio"
   | "pdf-compressor"
   | "pdf-merge"
   | "image-compressor"
@@ -18,7 +20,16 @@ export type LiveToolSlug =
 export type ToolBadge = {
   label: string;
   icon: string;
-  tone: "trending" | "popular" | "hot" | "new" | "featured" | "fast" | "top" | "recommended";
+  tone:
+    | "trending"
+    | "popular"
+    | "hot"
+    | "new"
+    | "featured"
+    | "fast"
+    | "top"
+    | "recommended"
+    | "unavailable";
 };
 
 export type ToolFaqItem = {
@@ -29,6 +40,7 @@ export type ToolFaqItem = {
 export type LiveTool = {
   slug: LiveToolSlug;
   to:
+    | "/tools/xphantor-studio"
     | "/tools/pdf-compressor"
     | "/tools/pdf-merge"
     | "/tools/image-compressor"
@@ -42,6 +54,7 @@ export type LiveTool = {
   keywords: string[];
   badge: ToolBadge;
   baseUses: number;
+  unavailable?: boolean;
   relatedSlugs: LiveToolSlug[];
   howToSteps: string[];
   faqs: ToolFaqItem[];
@@ -67,44 +80,46 @@ export function getDynamicUses(baseUses: number, seedOffset = 0): string {
 
 export const LIVE_TOOLS: LiveTool[] = [
   {
-    slug: "autocastify-youtube-automation",
-    to: "/tools/autocastify-youtube-automation",
-    title: "AutoCastify — YouTube AI & Auto-Uploader",
-    description:
-      "Auto-post videos from Google Drive to YouTube and generate AI titles, descriptions, and SEO tags automatically.",
-    image: autoCastifyImg,
-    categoryLabel: "AI Tools",
+    slug: "xphantor-studio",
+    to: "/tools/xphantor-studio",
+    title: "Xphantor Studio",
+    description: "All-in-One Google Drive to YouTube Auto-Uploader, AI Metadata & Bulk SEO Studio.",
+    image: xphantorStudioImg,
+    categoryLabel: "YouTube Automation & AI Studio",
     keywords: [
-      "autocastify",
+      "xphantor studio",
+      "xphantor ai studio",
       "youtube automation",
       "google drive to youtube auto uploader",
-      "youtube ai title description generator",
-      "youtube seo studio",
+      "ai metadata seo studio",
+      "bulk youtube auto tags",
+      "ai youtube comment replies",
+      "youtube upload queue",
     ],
     badge: { label: "Hot • Trending", icon: "🔥", tone: "hot" },
-    baseUses: 38450,
+    baseUses: 42800,
     relatedSlugs: ["pdf-compressor", "image-compressor", "qr-code-generator"],
     howToSteps: [
-      "Open AutoCastify Studio via https://autocastify.ai.studio.",
-      "Connect your Google Drive folder and link your YouTube channel.",
-      "Generate AI-powered YouTube titles, descriptions, tags, and SEO metadata.",
-      "Automate hands-free video publishing straight from Drive to YouTube.",
+      "Click Open Xphantor Studio to launch https://xphantor.ai.studio in a new tab.",
+      "Connect your Google Drive folders and authorize your YouTube channel.",
+      "Generate AI titles, descriptions, bulk channel SEO tags, and smart comment replies.",
+      "Queue hands-free Drive-to-YouTube uploads and track live upload logs from one dashboard.",
     ],
     faqs: [
       {
-        q: "How does AutoCastify automate YouTube uploads?",
-        a: "AutoCastify watches your connected Google Drive folder, generates optimized titles, descriptions, and tags with AI, and automatically publishes videos straight to your YouTube channel.",
+        q: "What is Xphantor Studio?",
+        a: "Xphantor Studio is an all-in-one AI-powered workspace connecting Google Drive directly with YouTube to automate uploads, AI metadata generation, bulk SEO tagging, AI comment replies, and upload queue tracking.",
       },
       {
-        q: "Does AutoCastify support YouTube SEO optimization?",
-        a: "Yes. It crafts high-CTR titles, keyword-rich descriptions, tags, and hashtags tailored for YouTube Search and Suggested discovery.",
+        q: "Can Xphantor Studio optimize tags across my entire YouTube channel?",
+        a: "Yes. Its Bulk Auto-Tags & Channel SEO engine scans your YouTube library, detects missing or underperforming tags, and applies AI-optimized tags in bulk with one click.",
       },
     ],
     seoArticle: {
-      heading: "Automate Your YouTube Channel Workflow with AutoCastify",
+      heading: "Automate Your Entire YouTube Workflow with Xphantor Studio",
       paragraphs: [
-        "AutoCastify is built for YouTube creators, Shorts channels, and digital teams who want to scale consistent publishing without spending hours manually writing descriptions, researching tags, and uploading files.",
-        "By connecting Google Drive directly to YouTube and combining smart AI metadata generation with automated folder-to-channel posting, AutoCastify turns a repetitive multi-hour routine into a clean, automated creator pipeline.",
+        "Xphantor Studio brings Google Drive to YouTube Auto-Posting, AI Metadata & SEO generation, Bulk Auto-Tags, AI Comment Replies, and Upload Queue Tracking into one streamlined creator workspace.",
+        "Built for modern creators, Shorts channels, and agencies, Xphantor Studio eliminates manual downloading, re-uploading, and repetitive channel SEO maintenance.",
       ],
     },
   },
@@ -371,6 +386,42 @@ export const LIVE_TOOLS: LiveTool[] = [
         "Quick Response (QR) codes have become the indispensable bridge connecting physical print materials to interactive digital experiences. From restaurant menus and conference badges to packaging labels and real estate listings, QR codes provide instantaneous access to web content with a simple camera scan.",
         "ToolNami's QR Code Generator creates permanent, direct-encoded barcodes without dynamic redirect proxies. This means your QR codes will never break, stop working, or require monthly subscription renewals to keep links active.",
         "Featuring multiple aesthetic color styles, generous error-correction padding, and instant high-resolution PNG downloads, ToolNami makes creating branded QR codes seamless, free, and completely secure.",
+      ],
+    },
+  },
+  {
+    slug: "autocastify-youtube-automation",
+    to: "/tools/autocastify-youtube-automation",
+    title: "AutoCastify — YouTube AI & Auto-Uploader",
+    description:
+      "This tool is currently unavailable. Please try our upgraded flagship tool, Xphantor Studio, instead.",
+    image: autoCastifyImg,
+    categoryLabel: "AI Tools",
+    keywords: [
+      "autocastify",
+      "youtube automation",
+      "google drive to youtube auto uploader",
+      "youtube ai title description generator",
+      "youtube seo studio",
+    ],
+    badge: { label: "Currently Unavailable", icon: "⏸️", tone: "unavailable" },
+    baseUses: 38450,
+    unavailable: true,
+    relatedSlugs: ["xphantor-studio", "pdf-compressor", "image-compressor"],
+    howToSteps: [
+      "AutoCastify is currently offline / temporarily unavailable.",
+      "Switch to our upgraded flagship tool, Xphantor Studio, for full Google Drive to YouTube automation.",
+    ],
+    faqs: [
+      {
+        q: "Why is AutoCastify currently unavailable?",
+        a: "AutoCastify is temporarily offline. We recommend using our upgraded flagship tool, Xphantor Studio, which includes Google Drive to YouTube Auto-Posting, AI Metadata, Bulk Auto-Tags, AI Comment Replies, and Upload Queue Tracking.",
+      },
+    ],
+    seoArticle: {
+      heading: "AutoCastify Status Notice — Upgrade to Xphantor Studio",
+      paragraphs: [
+        "AutoCastify is currently unavailable. Please try our upgraded flagship tool, Xphantor Studio, instead for complete Google Drive to YouTube automation, bulk SEO tagging, and AI comment management.",
       ],
     },
   },

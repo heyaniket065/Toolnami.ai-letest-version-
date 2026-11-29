@@ -1,12 +1,10 @@
 {
-  "projectId": "boxwood-lattice-kf6jr",
-  "appId": "1:982229552246:web:4bcdf94e7ac25859a62357",
-  "apiKey": "AIzaSyBxkrKWFCV4PSBz2PxlkPFMR8eJQxFRW3E",
-  "authDomain": "boxwood-lattice-kf6jr.firebaseapp.com",
-  "firestoreDatabaseId": "ai-studio-toolnami-d8aa86da-71f8-48c6-8e71-47ed3735db32",
-  "storageBucket": "boxwood-lattice-kf6jr.firebasestorage.app",
-  "messagingSenderId": "982229552246",
-  "measurementId": "",
-  "oAuthClientId": "982229552246-91gsdc7vcs94mkv9fn2hlku7ibts9o8m.apps.googleusercontent.com",
-  "recaptchaSiteKey": ""
+  "projectId": "toolnami-a7b3b",
+  "appId": "1:161500531077:web:631f72149afc40bc0d9cec",
+  "apiKey": "AIzaSyBujiTwmHi29nwnDRqzRAoFqdmSGvtWdHc",
+  "authDomain": "toolnami-a7b3b.firebaseapp.com",
+  "firestoreDatabaseId": "(default)",
+  "storageBucket": "toolnami-a7b3b.firebasestorage.app",
+  "messagingSenderId": "161500531077",
+  "measurementId": "G-DRPWC46R1S"
 }

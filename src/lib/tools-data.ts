@@ -17,6 +17,7 @@ export type Tool = {
   thumbnail_url: string | null;
   category_id: string | null;
   featured: boolean;
+  unavailable?: boolean;
   views: number;
 };
 
@@ -90,7 +91,8 @@ export const ALL_CATALOGUE_TOOLS: Tool[] = COMPLETE_TOOLS.map((t, index) => ({
   description: t.summary,
   thumbnail_url: t.image,
   category_id: t.category,
-  featured: t.isFeatured || t.badge.tone === "featured" || index < 12,
+  featured: !t.isUnavailable && (t.isFeatured || t.badge.tone === "featured" || index < 12),
+  unavailable: Boolean(t.isUnavailable),
   views: t.baseUses,
 }));
 
@@ -115,8 +117,8 @@ export const categoriesQuery = {
 export const featuredToolsQuery = {
   queryKey: ["tools", "featured"],
   queryFn: async (): Promise<Tool[]> => {
-    const featured = ALL_CATALOGUE_TOOLS.filter((t) => t.featured);
-    const hotTool = featured.find((t) => t.slug === "autocastify-youtube-automation");
+    const featured = ALL_CATALOGUE_TOOLS.filter((t) => t.featured && !t.unavailable);
+    const hotTool = featured.find((t) => t.slug === "xphantor-studio");
     if (!hotTool) return featured.slice(0, 6);
     return [hotTool, ...featured.filter((t) => t.slug !== hotTool.slug)].slice(0, 6);
   },

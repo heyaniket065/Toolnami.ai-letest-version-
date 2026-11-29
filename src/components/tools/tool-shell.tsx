@@ -95,6 +95,7 @@ export function ToolShell({
         fast: "bg-cyan-500/15 text-cyan-300 border-cyan-500/30",
         top: "bg-yellow-500/15 text-yellow-300 border-yellow-500/30",
         recommended: "bg-blue-500/15 text-blue-300 border-blue-500/30",
+        unavailable: "bg-amber-500/15 text-amber-600 dark:text-amber-300 border-amber-500/40",
       }[badge.tone]
     : null;
 
@@ -170,6 +171,7 @@ export function ToolShell({
         thumbnail_url: t.image,
         category_id: t.category,
         featured: t.isFeatured,
+        unavailable: t.isUnavailable,
         views: t.baseUses,
       }));
   }, [toolSlug]);
@@ -271,10 +273,21 @@ export function ToolShell({
               <p className="mx-auto mt-4 max-w-xl text-base text-muted-foreground sm:text-lg">
                 {tagline}
               </p>
-              <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary-soft px-3.5 py-1.5 text-xs font-medium text-primary">
-                <ShieldCheck className="size-3.5" /> Runs entirely in your browser — your files
-                never leave your device
-              </p>
+              {toolSlug === "autocastify-youtube-automation" ? (
+                <p className="mt-5 inline-flex items-center gap-2 rounded-full border border-amber-500/35 bg-amber-500/10 px-3.5 py-1.5 text-xs font-semibold text-amber-600 dark:text-amber-300">
+                  ⏸️ Currently Unavailable — Upgraded to Xphantor Studio
+                </p>
+              ) : toolSlug === "xphantor-studio" ? (
+                <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary-soft px-3.5 py-1.5 text-xs font-medium text-primary">
+                  <ShieldCheck className="size-3.5" /> Official ToolNami Flagship App — Google Drive
+                  &amp; YouTube AI Automation Studio
+                </p>
+              ) : (
+                <p className="mt-5 inline-flex items-center gap-2 rounded-full bg-primary-soft px-3.5 py-1.5 text-xs font-medium text-primary">
+                  <ShieldCheck className="size-3.5" /> Runs entirely in your browser — your files
+                  never leave your device
+                </p>
+              )}
             </Reveal>
           </div>
         </section>

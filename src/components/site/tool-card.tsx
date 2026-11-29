@@ -42,9 +42,20 @@ export function ToolCard({ tool, category }: { tool: Tool; category?: ToolCatego
 
   const targetSlug = completeTool?.slug || tool.slug;
   const saved = isToolSaved(targetSlug);
+  const isUnavailable = Boolean(
+    tool.unavailable ||
+    completeTool?.isUnavailable ||
+    targetSlug === "autocastify-youtube-automation",
+  );
 
   return (
-    <div className="group relative flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card text-left shadow-soft transition-all duration-300 hover:-translate-y-1 hover:border-primary/40 hover:shadow-lift">
+    <div
+      className={`group relative flex h-full flex-col overflow-hidden rounded-2xl border bg-card text-left shadow-soft transition-all duration-300 ${
+        isUnavailable
+          ? "border-amber-500/30 bg-card/80 hover:border-amber-500/50"
+          : "border-border hover:-translate-y-1 hover:border-primary/40 hover:shadow-lift"
+      }`}
+    >
       {/* 1-Click Bookmark Button */}
       <button
         type="button"
@@ -78,11 +89,17 @@ export function ToolCard({ tool, category }: { tool: Tool; category?: ToolCatego
                 setImgSrc("/assets/tools/3d-image-compressor.png");
               }
             }}
-            className="w-full h-full object-cover block transition-transform duration-300 group-hover:scale-105"
+            className={`w-full h-full object-cover block transition-transform duration-300 ${
+              isUnavailable ? "opacity-70 grayscale-[45%]" : "group-hover:scale-105"
+            }`}
             referrerPolicy="no-referrer"
             loading="lazy"
           />
-          {tool.slug === "autocastify-youtube-automation" ? (
+          {isUnavailable ? (
+            <span className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full border border-amber-500/40 bg-background/90 backdrop-blur-sm px-2.5 py-1 text-[11px] font-bold text-amber-600 dark:text-amber-300 shadow-sm">
+              ⏸️ Currently Unavailable
+            </span>
+          ) : targetSlug === "xphantor-studio" ? (
             <span className="absolute top-3 left-3 inline-flex items-center gap-1 rounded-full bg-rose-500 px-2.5 py-1 text-[11px] font-bold text-white shadow-sm">
               🔥 Hot • Trending
             </span>
@@ -99,7 +116,13 @@ export function ToolCard({ tool, category }: { tool: Tool; category?: ToolCatego
               {category.name}
             </span>
           ) : null}
-          <h3 className="text-base font-semibold text-card-foreground sm:text-lg group-hover:text-primary transition-colors">
+          <h3
+            className={`text-base font-semibold sm:text-lg transition-colors ${
+              isUnavailable
+                ? "text-muted-foreground group-hover:text-foreground"
+                : "text-card-foreground group-hover:text-primary"
+            }`}
+          >
             {tool.title}
           </h3>
           <p className="line-clamp-2 text-sm text-muted-foreground">{tool.description}</p>
@@ -107,15 +130,21 @@ export function ToolCard({ tool, category }: { tool: Tool; category?: ToolCatego
             <span
               suppressHydrationWarning
               className={`flex items-center gap-1.5 transition-all duration-300 ${
-                hasIncremented ? "text-emerald-400 font-semibold" : ""
+                !isUnavailable && hasIncremented ? "text-emerald-400 font-semibold" : ""
               }`}
             >
               <Eye className="size-3.5" />
               <span suppressHydrationWarning>{usageCount}</span>
             </span>
-            <span className="inline-flex items-center gap-1 text-primary font-semibold text-[11px] group-hover:underline">
-              Use tool <ArrowUpRight className="size-3.5" />
-            </span>
+            {isUnavailable ? (
+              <span className="inline-flex items-center gap-1 text-amber-600 dark:text-amber-400 font-semibold text-[11px]">
+                Unavailable
+              </span>
+            ) : (
+              <span className="inline-flex items-center gap-1 text-primary font-semibold text-[11px] group-hover:underline">
+                Use tool <ArrowUpRight className="size-3.5" />
+              </span>
+            )}
           </div>
         </div>
       </Link>

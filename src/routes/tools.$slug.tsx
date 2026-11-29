@@ -42,6 +42,7 @@ import { BackgroundRemoverTool } from "@/components/tools/background-remover-too
 import { ImageSizeReducerTool } from "@/components/tools/image-size-reducer-tool";
 import { AiImageGeneratorTool } from "@/components/tools/ai-image-generator-tool";
 import { AutoCastifyTool } from "@/components/tools/autocastify-tool";
+import { XphantorStudioTool } from "@/components/tools/xphantor-studio-tool";
 import {
   PdfRotateTool,
   PdfSplitTool,
@@ -159,59 +160,88 @@ function DynamicToolPage() {
       }}
       dynamicUses={dynamicUsageText}
       toolSlug={tool.slug}
-      relatedSlugs={["pdf-compressor", "image-compressor", "qr-code-generator"] as LiveToolSlug[]}
+      relatedSlugs={
+        (tool.slug === "autocastify-youtube-automation"
+          ? ["xphantor-studio", "pdf-compressor", "image-compressor"]
+          : ["pdf-compressor", "image-compressor", "qr-code-generator"]) as LiveToolSlug[]
+      }
       about={tool.technicalDescription}
       steps={tool.howToSteps}
       benefits={
-        tool.slug === "autocastify-youtube-automation"
+        tool.slug === "xphantor-studio"
           ? [
               {
                 title: "Google Drive → YouTube Auto-Posting",
-                body: "Drop videos into your connected Google Drive folder and let AutoCastify publish them directly to YouTube automatically.",
+                body: "Select videos directly from Google Drive folders and publish or queue them to YouTube with zero manual downloading or re-uploading.",
               },
               {
-                title: "AI-Crafted Titles, Descriptions & Tags",
-                body: "Generate high-CTR YouTube titles, SEO-optimized descriptions, and ranking tags tailored to every upload.",
+                title: "AI Metadata & Bulk Channel SEO",
+                body: "Generate high-CTR titles, structured descriptions, hashtags, and scan your entire YouTube library to apply AI-optimized tags in bulk.",
               },
               {
-                title: "Hands-Free Creator Workflow",
-                body: "Eliminate repetitive uploading, formatting, and scheduling so you can focus on producing great content.",
+                title: "AI Comment Replies & Queue Tracking",
+                body: "Sync recent YouTube comments for brand-aligned AI replies and track active uploads, pending jobs, and full upload logs in one dashboard.",
               },
             ]
-          : [
-              {
-                title: "100% Client-Side Privacy",
-                body: "Files and data are processed locally on your machine with zero server uploads.",
-              },
-              {
-                title: "No Size or Usage Limits",
-                body: "Use this tool as many times as you need without signup or restrictions.",
-              },
-              {
-                title: "Lightning Fast Execution",
-                body: "Hardware-accelerated processing provides instant real-time results.",
-              },
-            ]
+          : tool.slug === "autocastify-youtube-automation"
+            ? [
+                {
+                  title: "Currently Unavailable",
+                  body: "AutoCastify is currently paused while we consolidate our YouTube automation engine into Xphantor Studio.",
+                },
+                {
+                  title: "Upgraded Replacement Available",
+                  body: "Xphantor Studio brings Google Drive to YouTube auto-posting, AI metadata, bulk channel SEO tags, and AI comment replies in one workspace.",
+                },
+                {
+                  title: "Instant Migration",
+                  body: "Launch Xphantor Studio directly at xphantor.ai.studio with your Google Drive and YouTube channel in minutes.",
+                },
+              ]
+            : [
+                {
+                  title: "100% Client-Side Privacy",
+                  body: "Files and data are processed locally on your machine with zero server uploads.",
+                },
+                {
+                  title: "No Size or Usage Limits",
+                  body: "Use this tool as many times as you need without signup or restrictions.",
+                },
+                {
+                  title: "Lightning Fast Execution",
+                  body: "Hardware-accelerated processing provides instant real-time results.",
+                },
+              ]
       }
       faqs={tool.faqs}
       seo={
-        tool.slug === "autocastify-youtube-automation"
+        tool.slug === "xphantor-studio"
           ? {
-              heading: "About AutoCastify — AI YouTube Automation & Google Drive Auto-Uploader",
+              heading:
+                "About Xphantor Studio — Google Drive to YouTube Auto-Uploader, AI Metadata & Bulk SEO Studio",
               paragraphs: [
                 tool.technicalDescription,
-                "Managing a growing YouTube channel takes far more than recording videos — creators spend hours crafting clickable titles, writing keyword-rich descriptions, researching SEO tags, and manually uploading files from cloud storage. AutoCastify (https://autocastify.ai.studio) brings all of those tasks together into one streamlined automation studio.",
-                "Simply organize your finished videos or YouTube Shorts in a Google Drive folder, let AutoCastify generate search-friendly titles, descriptions, and metadata automatically, and publish straight to YouTube without manual downloads or tedious copy-pasting.",
+                "Managing a growing YouTube channel takes far more than recording videos — creators spend hours downloading files from cloud storage, writing high-CTR titles and structured descriptions, updating low-performing tags across older videos, and replying to viewer comments. Xphantor Studio (https://xphantor.ai.studio) brings all of those workflows together inside one unified AI workspace.",
+                "Connect your Google Drive folders directly to YouTube to publish or queue videos with zero manual downloads, run one-click Bulk Auto-Tags across your entire channel library, auto-generate brand-aligned AI comment replies, and monitor every active and completed job from the integrated Upload Queue & History dashboard.",
               ],
             }
-          : {
-              heading: `About ${tool.title} — Free Online Tool`,
-              paragraphs: [
-                tool.technicalDescription,
-                `ToolNami's ${tool.title} is designed to be 100% private, ultra-fast, and completely free. Unlike legacy web tools that require you to upload confidential data to remote cloud servers, our architecture runs directly within your modern web browser using client-side WebAssembly, JavaScript, and HTML5 APIs.`,
-                `Whether you are a developer, designer, student, accountant, or business professional, this tool streamlines your daily workflow with zero software installations, zero credit card requirements, and zero usage limits.`,
-              ],
-            }
+          : tool.slug === "autocastify-youtube-automation"
+            ? {
+                heading: "AutoCastify Status — Currently Unavailable (Upgraded to Xphantor Studio)",
+                paragraphs: [
+                  tool.technicalDescription,
+                  "AutoCastify is currently unavailable. We have upgraded and expanded our YouTube automation suite into our new flagship platform, Xphantor Studio (https://xphantor.ai.studio).",
+                  "Xphantor Studio includes seamless Google Drive to YouTube auto-posting, an AI Metadata & SEO Studio, one-click Bulk Auto-Tags & Channel SEO, AI Comment Replies & Community Management, and unified Upload Queue & History Tracking.",
+                ],
+              }
+            : {
+                heading: `About ${tool.title} — Free Online Tool`,
+                paragraphs: [
+                  tool.technicalDescription,
+                  `ToolNami's ${tool.title} is designed to be 100% private, ultra-fast, and completely free. Unlike legacy web tools that require you to upload confidential data to remote cloud servers, our architecture runs directly within your modern web browser using client-side WebAssembly, JavaScript, and HTML5 APIs.`,
+                  `Whether you are a developer, designer, student, accountant, or business professional, this tool streamlines your daily workflow with zero software installations, zero credit card requirements, and zero usage limits.`,
+                ],
+              }
       }
     >
       <InteractiveToolWorkspace tool={tool} />
@@ -403,6 +433,13 @@ function InteractiveToolWorkspace({ tool }: { tool: CompleteTool }) {
       return <MetaTagGeneratorTool />;
     case "ai-image-generator":
       return <AiImageGeneratorTool />;
+    case "xphantor-studio":
+    case "xphantor":
+    case "xphantor-ai":
+    case "xphantor-youtube-automation":
+    case "youtube-bulk-seo":
+    case "youtube-comment-ai":
+      return <XphantorStudioTool />;
     case "autocastify-youtube-automation":
     case "autocastify":
     case "youtube-automation":

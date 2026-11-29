@@ -95,7 +95,7 @@ const TRUST = [
 ];
 
 const QUICK_LAUNCH_PILLS = [
-  { label: "🔥 AutoCastify (YouTube AI)", slug: "autocastify-youtube-automation" },
+  { label: "🔥 Xphantor Studio (YouTube AI)", slug: "xphantor-studio" },
   { label: "PDF Unlock", slug: "pdf-unlock" },
   { label: "Word to PDF", slug: "word-to-pdf" },
   { label: "Image Upscaler", slug: "image-upscaler" },
@@ -260,6 +260,7 @@ function Home() {
                         <img
                           src={t.image}
                           alt={t.title}
+                          referrerPolicy="no-referrer"
                           className="h-12 w-18 shrink-0 rounded-xl object-cover border border-border/50"
                         />
                         <div className="min-w-0 flex-1">
@@ -300,6 +301,7 @@ function Home() {
                         <img
                           src={t.image}
                           alt={t.title}
+                          referrerPolicy="no-referrer"
                           className="h-12 w-18 shrink-0 rounded-xl object-cover border border-border/50"
                         />
                         <div className="min-w-0 flex-1">
