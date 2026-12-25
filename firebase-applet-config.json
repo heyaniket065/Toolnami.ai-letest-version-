@@ -3,8 +3,10 @@
   "appId": "1:161500531077:web:631f72149afc40bc0d9cec",
   "apiKey": "AIzaSyBujiTwmHi29nwnDRqzRAoFqdmSGvtWdHc",
   "authDomain": "toolnami-a7b3b.firebaseapp.com",
-  "firestoreDatabaseId": "(default)",
+  "firestoreDatabaseId": "ai-studio-toolnami-d8aa86da-71f8-48c6-8e71-47ed3735db32",
   "storageBucket": "toolnami-a7b3b.firebasestorage.app",
   "messagingSenderId": "161500531077",
-  "measurementId": "G-DRPWC46R1S"
+  "measurementId": "G-DRPWC46R1S",
+  "oAuthClientId": "161500531077-vh8c06f3riafknhiiotudkp5oeca4rnj.apps.googleusercontent.com",
+  "recaptchaSiteKey": ""
 }

@@ -3,6 +3,7 @@ import {
   Calculator,
   ChevronDown,
   Code,
+  Coffee,
   FileText,
   Heart,
   Image,
@@ -16,15 +17,19 @@ import {
 import { useEffect, useRef, useState } from "react";
 
 import { Logo } from "./logo";
+import { ScrollProgressBar } from "./scroll-progress-and-top";
 import { SearchDialog } from "./search-dialog";
 import { ThemeToggle } from "./theme-toggle";
 import { UserMenu } from "./user-menu";
 import { useRecentAndSavedTools } from "@/hooks/use-recent-tools";
+import { openSupportDialog } from "@/lib/support-config";
 import { CATEGORY_TOOL_COUNTS, DEFAULT_CATEGORIES } from "@/lib/tools-data";
 
 const NAV = [
   { label: "Home", to: "/" },
   { label: "Tools", to: "/tools" },
+  { label: "Games (24+)", to: "/games" },
+  { label: "Support (UPI)", to: "/support" },
   { label: "About", to: "/about" },
   { label: "Contact", to: "/contact" },
 ] as const;
@@ -96,9 +101,20 @@ export function Header() {
             to="/tools"
             search={{ page: 1 }}
             activeProps={{ className: "text-primary bg-primary-soft" }}
-            className="relative rounded-full px-4 py-2 text-sm font-medium text-muted-foreground transition-all duration-200 hover:text-primary hover:bg-primary-soft/70"
+            className="relative rounded-full px-4 py-2 text-sm font-medium text-muted-foreground transition-all duration-200 hover:text-primary hover:bg-primary-soft/70 whitespace-nowrap shrink-0"
           >
             All Tools
+          </Link>
+
+          <Link
+            to="/games"
+            activeProps={{ className: "text-primary bg-primary-soft" }}
+            className="relative inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-sm font-medium text-muted-foreground transition-all duration-200 hover:text-primary hover:bg-primary-soft/70 whitespace-nowrap shrink-0"
+          >
+            <span>Games</span>
+            <span className="rounded-full bg-accent px-1.5 py-0.5 text-[10px] font-bold leading-none text-accent-foreground">
+              24+
+            </span>
           </Link>
 
           {/* Categories Mega-Menu Dropdown */}
@@ -202,6 +218,16 @@ export function Header() {
               <span>{savedSlugs.length}</span>
             </Link>
           ) : null}
+          <button
+            type="button"
+            onClick={openSupportDialog}
+            title="Support ToolNami via UPI"
+            aria-label="Support ToolNami via UPI"
+            className="inline-flex h-10 items-center gap-1.5 rounded-full border border-amber-300/70 bg-amber-50/90 px-3 text-xs font-bold text-amber-800 transition-all hover:border-amber-400 hover:bg-amber-100 active:scale-95 dark:border-amber-700/60 dark:bg-amber-950/50 dark:text-amber-300 dark:hover:bg-amber-900/60 cursor-pointer"
+          >
+            <Coffee className="size-3.5 shrink-0" />
+            <span className="hidden sm:inline md:hidden xl:inline">Support</span>
+          </button>
           <ThemeToggle />
           <Link
             to="/tools"
@@ -272,6 +298,7 @@ export function Header() {
           </Link>
         </nav>
       </div>
+      <ScrollProgressBar />
     </header>
   );
 }

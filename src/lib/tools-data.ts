@@ -100,7 +100,7 @@ export const CATEGORY_TOOL_COUNTS: Record<string, number> = ALL_CATALOGUE_TOOLS.
   (acc, tool) => {
     const cat = tool.category_id || "other";
     acc[cat] = (acc[cat] || 0) + 1;
-    acc.all = (acc.all || 0) + 1;
+    acc["all"] = (acc["all"] || 0) + 1;
     return acc;
   },
   { all: 0 } as Record<string, number>,

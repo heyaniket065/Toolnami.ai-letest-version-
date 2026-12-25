@@ -24,7 +24,15 @@ export const Route = createFileRoute("/about")({
         property: "og:description",
         content: "The story and purpose behind ToolNami's growing library of free online tools.",
       },
-      { property: "og:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      {
+        property: "og:image",
+        content:
+          "https://toolnami.ai.studio/assets/aistudio/file_00000000ef308230860533e68803beb0_b1e5b74e.png",
+      },
+      {
+        property: "og:image:alt",
+        content: "Aniket Bhalerao — Creator & Founder of LuminaLM and ToolNami",
+      },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Instgram136" },
       { name: "twitter:creator", content: "@Instgram136" },
@@ -33,7 +41,11 @@ export const Route = createFileRoute("/about")({
         name: "twitter:description",
         content: "The story and purpose behind ToolNami's growing library of free online tools.",
       },
-      { name: "twitter:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      {
+        name: "twitter:image",
+        content:
+          "https://toolnami.ai.studio/assets/aistudio/file_00000000ef308230860533e68803beb0_b1e5b74e.png",
+      },
     ],
     links: [{ rel: "canonical", href: "https://toolnami.ai.studio/about" }],
   }),
@@ -149,29 +161,39 @@ function AboutPage() {
         <Reveal>
           <div className="overflow-hidden rounded-3xl border border-border bg-card p-8 shadow-soft sm:p-12">
             <div className="grid gap-8 md:grid-cols-[1.4fr_1fr] md:items-center">
-              <div>
-                <h2 className="text-2xl font-bold sm:text-3xl">Who builds ToolNami</h2>
-                <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">
-                  ToolNami is created by{" "}
-                  <strong className="text-foreground">Aniket Bhalerao</strong>, founder of{" "}
-                  <strong className="text-foreground">LuminaLM</strong> — a small independent studio
-                  focused on useful, well-made digital products. LuminaLM's guiding line says it
-                  best: Think Better. Build Better.
-                </p>
-                <div className="mt-6 flex flex-wrap gap-3">
-                  <Link
-                    to="/tools"
-                    search={{ page: 1 }}
-                    className="inline-flex rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-all hover:brightness-110 active:scale-95"
-                  >
-                    Browse the tools
-                  </Link>
-                  <Link
-                    to="/contact"
-                    className="inline-flex rounded-xl border border-border px-5 py-3 text-sm font-semibold transition-all hover:border-primary/40 hover:text-primary active:scale-95"
-                  >
-                    Get in touch
-                  </Link>
+              <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
+                <img
+                  src="/assets/aistudio/file_00000000ef308230860533e68803beb0_b1e5b74e.png"
+                  alt="Aniket Bhalerao — Creator & Founder of LuminaLM and ToolNami"
+                  title="Aniket Bhalerao"
+                  width={112}
+                  height={168}
+                  className="h-36 w-28 shrink-0 rounded-2xl border border-border bg-muted object-cover object-top shadow-soft"
+                />
+                <div>
+                  <h2 className="text-2xl font-bold sm:text-3xl">Who builds ToolNami</h2>
+                  <p className="mt-3 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                    ToolNami is created by{" "}
+                    <strong className="text-foreground">Aniket Bhalerao</strong>, founder of{" "}
+                    <strong className="text-foreground">LuminaLM</strong> — an independent studio
+                    focused on useful, well-made digital products across AI, web tools, automation,
+                    storytelling, and strategic thinking. Guiding motto: Think Better. Build Better.
+                  </p>
+                  <div className="mt-5 flex flex-wrap gap-3">
+                    <Link
+                      to="/tools"
+                      search={{ page: 1 }}
+                      className="inline-flex rounded-xl bg-primary px-5 py-3 text-sm font-semibold text-primary-foreground transition-all hover:brightness-110 active:scale-95"
+                    >
+                      Browse the tools
+                    </Link>
+                    <Link
+                      to="/contact"
+                      className="inline-flex rounded-xl border border-border px-5 py-3 text-sm font-semibold transition-all hover:border-primary/40 hover:text-primary active:scale-95"
+                    >
+                      View full profile
+                    </Link>
+                  </div>
                 </div>
               </div>
               <dl className="grid gap-4 rounded-2xl bg-primary-soft p-6">

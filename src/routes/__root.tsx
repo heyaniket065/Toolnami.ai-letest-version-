@@ -7,7 +7,7 @@ import {
   HeadContent,
   Scripts,
 } from "@tanstack/react-router";
-import { useEffect, type ReactNode } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
@@ -15,6 +15,8 @@ import { Header } from "@/components/site/header";
 import { Footer } from "@/components/site/footer";
 import { Helmet } from "@/components/site/helmet";
 import { WelcomeModal } from "@/components/site/welcome-modal";
+import { SupportDialog } from "@/components/site/support-dialog";
+import { BackToTopButton } from "@/components/site/scroll-progress-and-top";
 import { AiAssistant } from "@/components/ai-assistant";
 import { Toaster } from "@/components/ui/sonner";
 import { AuthProvider } from "@/hooks/use-auth";
@@ -88,7 +90,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "ToolNami is a clean, fast platform of free online tools for everyday work — PDF, image, text, SEO and developer utilities.",
+          "ToolNami is a clean, fast platform of 96+ free online tools and 24 browser games — PDF, image, text, SEO, calculators, and developer utilities.",
       },
       {
         name: "keywords",
@@ -195,16 +197,54 @@ const schemaOrgJsonLd = JSON.stringify({
       url: "https://toolnami.ai.studio",
       founder: {
         "@type": "Person",
+        "@id": "https://toolnami.ai.studio/#aniket-bhalerao",
         name: "Aniket Bhalerao",
-        jobTitle: "Creator & Founder of LuminaLM",
+        alternateName: ["LuminaLM", "heyaniket065"],
+        jobTitle: "Creator & Founder of LuminaLM and ToolNami",
+        url: "https://toolnami.ai.studio/contact",
+        email: "mailto:aniketbhalerao065@gmail.com",
+        image: {
+          "@type": "ImageObject",
+          url: "https://toolnami.ai.studio/assets/aistudio/file_00000000ef308230860533e68803beb0_b1e5b74e.png",
+          contentUrl:
+            "https://toolnami.ai.studio/assets/aistudio/file_00000000ef308230860533e68803beb0_b1e5b74e.png",
+          width: 1024,
+          height: 1536,
+          caption: "Aniket Bhalerao — Creator & Founder of LuminaLM and ToolNami",
+        },
+        knowsAbout: [
+          "Artificial Intelligence",
+          "Website & Application Development",
+          "Digital Innovation",
+          "Technology & Automation",
+          "Storytelling & Content Creation",
+          "Psychology & Strategic Thinking",
+        ],
+        sameAs: [
+          "https://sites.google.com/view/aniketbhalerao",
+          "https://aniketbhalerao.lovable.app",
+          "https://heyaniket065.lovable.app",
+          "https://youtube.com/@luminalm065",
+          "https://www.instagram.com/hey_aniket_065",
+          "https://www.instagram.com/toolnami",
+          "https://www.instagram.com/noxz_.editz.7",
+          "https://x.com/Instgram136",
+          "https://www.linkedin.com/in/aniket-bhalerao-o07",
+          "https://github.com/heyaniket065",
+          "https://www.facebook.com/share/19cdfcUFpw/",
+          "https://www.facebook.com/share/19A2JSPkko/",
+        ],
       },
       sameAs: [
+        "https://sites.google.com/view/aniketbhalerao",
         "https://youtube.com/@luminalm065",
         "https://www.instagram.com/hey_aniket_065",
+        "https://www.instagram.com/toolnami",
         "https://x.com/Instgram136",
         "https://www.linkedin.com/in/aniket-bhalerao-o07",
         "https://github.com/heyaniket065",
         "https://www.facebook.com/share/19cdfcUFpw/",
+        "https://www.facebook.com/share/19A2JSPkko/",
       ],
     },
   ],
@@ -252,6 +292,13 @@ gtag('config', 'G-0G6TS8RDZX');`,
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+  const [supportOpen, setSupportOpen] = useState(false);
+
+  useEffect(() => {
+    const onOpenSupport = () => setSupportOpen(true);
+    window.addEventListener("toolnami:open-support", onOpenSupport);
+    return () => window.removeEventListener("toolnami:open-support", onOpenSupport);
+  }, []);
 
   // Inject Monetag & Adsterra ad scripts cleanly into <head> after React hydration completes.
   // Doing this post-hydration prevents React 19 from deduplicating same-src tags
@@ -284,9 +331,9 @@ function RootComponent() {
       }
       const script = document.createElement("script");
       script.src = tag.src;
-      script.dataset.adId = tag.id;
+      script.dataset["adId"] = tag.id;
       if (tag.zone) {
-        script.dataset.zone = tag.zone;
+        script.dataset["zone"] = tag.zone;
       }
       script.async = true;
       if (tag.cfAsync) {
@@ -323,6 +370,8 @@ function RootComponent() {
           <Footer />
         </div>
         <WelcomeModal />
+        <SupportDialog open={supportOpen} onOpenChange={setSupportOpen} />
+        <BackToTopButton />
         <AiAssistant />
         <Toaster position="top-center" richColors />
       </AuthProvider>

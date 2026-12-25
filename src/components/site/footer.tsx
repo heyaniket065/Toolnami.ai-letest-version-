@@ -1,9 +1,11 @@
 import { Link } from "@tanstack/react-router";
-import { Facebook, Instagram, Loader2, Mail, ShieldCheck, Youtube } from "lucide-react";
+import { Coffee, Facebook, Instagram, Loader2, Mail, ShieldCheck, Youtube } from "lucide-react";
 import { useState } from "react";
 import { toast } from "sonner";
 
 import { Logo } from "./logo";
+import { COMPLETE_TOOLS } from "@/lib/complete-tools";
+import { openSupportDialog } from "@/lib/support-config";
 
 const SOCIALS = [
   { label: "YouTube", href: "https://youtube.com/@luminalm065", Icon: Youtube },
@@ -55,9 +57,9 @@ export function Footer() {
         <div className="lg:col-span-2">
           <Logo />
           <p className="mt-4 max-w-sm text-sm leading-relaxed text-muted-foreground">
-            ToolNami is a fast, free, and privacy-first platform of 100+ browser-based utilities for
-            PDF documents, image optimization, developer formatting, technical SEO, financial
-            calculators, and AI content workflows.
+            ToolNami is a fast, free, and privacy-first platform of {COMPLETE_TOOLS.length}+
+            browser-based utilities and 24 arcade games — PDF, image, developer formatting, SEO,
+            calculators, and AI workflows.
           </p>
           <form onSubmit={subscribe} className="mt-6 flex max-w-sm gap-2">
             <input
@@ -97,6 +99,14 @@ export function Footer() {
             >
               <Mail className="size-[18px]" />
             </a>
+            <button
+              type="button"
+              onClick={openSupportDialog}
+              className="inline-flex h-10 items-center gap-1.5 rounded-full border border-amber-300/70 bg-amber-50/90 px-3.5 text-xs font-bold text-amber-800 transition-all hover:-translate-y-0.5 hover:border-amber-400 hover:bg-amber-100 dark:border-amber-700/60 dark:bg-amber-950/50 dark:text-amber-300 cursor-pointer"
+            >
+              <Coffee className="size-3.5" />
+              <span>Support (UPI)</span>
+            </button>
           </div>
         </div>
 
@@ -131,7 +141,17 @@ export function Footer() {
                 search={{ page: 1 }}
                 className="transition-colors hover:text-primary"
               >
-                All 100 Tools Directory
+                All {COMPLETE_TOOLS.length} Tools Directory
+              </Link>
+            </li>
+            <li>
+              <Link to="/games" className="transition-colors hover:text-primary">
+                Games Arcade (24 Games)
+              </Link>
+            </li>
+            <li>
+              <Link to="/support" className="transition-colors hover:text-primary">
+                Support Developer (UPI)
               </Link>
             </li>
             <li>

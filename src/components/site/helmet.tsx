@@ -16,68 +16,89 @@ interface PageSeoMeta {
   ogImage: string;
 }
 
-const STATIC_PAGE_META: Record<string, { title: string; description: string; keywords?: string }> =
-  {
-    "/": {
-      title: "ToolNami — 100 Free Online Tools for PDF, Image, Text, SEO & AI",
-      description:
-        "ToolNami is a fast, clutter-free platform of 100+ free online tools for PDF, image, text, developer, calculator, SEO, and AI workflows.",
-      keywords: SITE_GLOBAL_KEYWORDS.join(", "),
-    },
-    "/tools": {
-      title: "All 100 Online Tools Directory — ToolNami",
-      description:
-        "Browse the full ToolNami directory of 100 free online tools: PDF, image, text, SEO, calculators, AI, and developer utilities.",
-      keywords: [
-        ...SITE_GLOBAL_KEYWORDS,
-        "online tools directory",
-        "all in one web utilities",
-        "free pdf image text tools",
-      ].join(", "),
-    },
-    "/about": {
-      title: "About ToolNami — Fast, Free Online Tools by Aniket Bhalerao",
-      description:
-        "Learn the story behind ToolNami, created by Aniket Bhalerao (LuminaLM) to make everyday online PDF, image, text, and developer tools fast and free.",
-      keywords: "about toolnami, aniket bhalerao, luminalm, free online tools platform",
-    },
-    "/contact": {
-      title: "Contact ToolNami — Support, Feedback & Partnerships",
-      description:
-        "Get in touch with the ToolNami team for support, bug reports, tool requests, or partnership inquiries.",
-      keywords: "contact toolnami, aniket bhalerao contact, luminalm support, toolnami feedback",
-    },
-    "/privacy-policy": {
-      title: "Privacy Policy — ToolNami",
-      description:
-        "ToolNami Privacy Policy: Learn how we protect your privacy with client-side browser processing, transparent analytics, and zero file storage.",
-      keywords: "toolnami privacy policy, client side tools privacy, secure online tools",
-    },
-    "/terms": {
-      title: "Terms & Conditions — ToolNami",
-      description:
-        "ToolNami Terms & Conditions: Understand acceptable use, intellectual property, service availability, and limitations of liability.",
-      keywords: "toolnami terms and conditions, terms of service, free online tools terms",
-    },
-    "/auth": {
-      title: "Sign In or Create Your ToolNami Account — ToolNami",
-      description:
-        "Log in or sign up for ToolNami to save favorite tools, sync your preferences, and access your workspace across devices.",
-      keywords: "toolnami login, toolnami sign up, save favorite online tools",
-    },
-    "/reset-password": {
-      title: "Reset Your Password — ToolNami",
-      description:
-        "Choose a new password for your ToolNami account and get straight back to your favorite online tools.",
-      keywords: "reset toolnami password, account recovery",
-    },
-    "/dashboard": {
-      title: "Your ToolNami Dashboard — Profile & Saved Tools",
-      description:
-        "Manage your ToolNami profile, account settings, saved favorite tools, and recent activity in one place.",
-      keywords: "toolnami dashboard, saved tools, favorite utilities",
-    },
-  };
+const FOUNDER_PHOTO_URL = `${SITE_BASE_URL}/assets/aistudio/file_00000000ef308230860533e68803beb0_b1e5b74e.png`;
+
+const STATIC_PAGE_META: Record<
+  string,
+  { title: string; description: string; keywords?: string; ogImage?: string }
+> = {
+  "/": {
+    title: "ToolNami — 102+ Free Online Tools & 24 Browser Games",
+    description:
+      "ToolNami is a fast, clutter-free platform of 102+ free online tools and 24 arcade games for PDF, image, text, developer, calculator, SEO, and AI workflows.",
+    keywords: SITE_GLOBAL_KEYWORDS.join(", "),
+  },
+  "/tools": {
+    title: "All 102 Online Tools Directory — ToolNami",
+    description:
+      "Browse the full ToolNami directory of 102 free online tools: PDF, image, text, SEO, calculators, AI, and developer utilities.",
+    keywords: [
+      ...SITE_GLOBAL_KEYWORDS,
+      "online tools directory",
+      "all in one web utilities",
+      "free pdf image text tools",
+    ].join(", "),
+  },
+  "/games": {
+    title: "ToolNami Arcade — 24 Free Browser Games",
+    description:
+      "Play 24 free client-side games in ToolNami Arcade: Mini Chess, Ludo, Snakes & Ladders, Neon Serpent, Block Breaker, Sudoku, Minesweeper, and more.",
+    keywords:
+      "toolnami arcade, free browser games, mini chess, ludo online, sudoku, minesweeper, snake game, typing rush",
+  },
+  "/support": {
+    title: "Support ToolNami — Donate via UPI",
+    description:
+      "Support Aniket Bhalerao and help keep 102+ free online tools and 24 browser games fast, private, and free. Donate directly via UPI QR.",
+    keywords: "support toolnami, donate toolnami, aniket bhalerao upi, buy me a chai",
+    ogImage: FOUNDER_PHOTO_URL,
+  },
+  "/about": {
+    title: "About ToolNami — Fast, Free Online Tools by Aniket Bhalerao",
+    description:
+      "Learn the story behind ToolNami, created by Aniket Bhalerao (LuminaLM) to make everyday online PDF, image, text, and developer tools fast and free.",
+    keywords: "about toolnami, aniket bhalerao, luminalm, free online tools platform",
+    ogImage: FOUNDER_PHOTO_URL,
+  },
+  "/contact": {
+    title: "Aniket Bhalerao — Creator & Founder | Contact ToolNami & LuminaLM",
+    description:
+      "Connect with Aniket Bhalerao, Creator & Founder of LuminaLM and ToolNami. Send messages, view official social profiles, and explore all ecosystem projects.",
+    keywords:
+      "aniket bhalerao, luminalm, contact toolnami, aniket bhalerao photo, toolnami founder, digital innovator",
+    ogImage: FOUNDER_PHOTO_URL,
+  },
+  "/privacy-policy": {
+    title: "Privacy Policy — ToolNami",
+    description:
+      "ToolNami Privacy Policy: Learn how we protect your privacy with client-side browser processing, transparent analytics, and zero file storage.",
+    keywords: "toolnami privacy policy, client side tools privacy, secure online tools",
+  },
+  "/terms": {
+    title: "Terms & Conditions — ToolNami",
+    description:
+      "ToolNami Terms & Conditions: Understand acceptable use, intellectual property, service availability, and limitations of liability.",
+    keywords: "toolnami terms and conditions, terms of service, free online tools terms",
+  },
+  "/auth": {
+    title: "Sign In or Create Your ToolNami Account — ToolNami",
+    description:
+      "Log in or sign up for ToolNami to save favorite tools, sync your preferences, and access your workspace across devices.",
+    keywords: "toolnami login, toolnami sign up, save favorite online tools",
+  },
+  "/reset-password": {
+    title: "Reset Your Password — ToolNami",
+    description:
+      "Choose a new password for your ToolNami account and get straight back to your favorite online tools.",
+    keywords: "reset toolnami password, account recovery",
+  },
+  "/dashboard": {
+    title: "Your ToolNami Dashboard — Profile & Saved Tools",
+    description:
+      "Manage your ToolNami profile, account settings, saved favorite tools, and recent activity in one place.",
+    keywords: "toolnami dashboard, saved tools, favorite utilities",
+  },
+};
 
 function buildCanonicalUrl(pathname: string): string {
   if (!pathname || pathname === "/") {
@@ -112,7 +133,7 @@ function resolvePageSeo(pathname: string): PageSeoMeta {
     description: staticMeta.description,
     keywords: staticMeta.keywords || SITE_GLOBAL_KEYWORDS.join(", "),
     canonicalUrl,
-    ogImage: `${SITE_BASE_URL}/assets/tools/3d-pdf-compressor.png`,
+    ogImage: staticMeta.ogImage || `${SITE_BASE_URL}/assets/tools/3d-pdf-compressor.png`,
   };
 }
 

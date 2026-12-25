@@ -487,7 +487,7 @@ function PasswordGeneratorTool() {
     window.crypto.getRandomValues(array);
     let result = "";
     for (let i = 0; i < length; i++) {
-      result += chars[array[i] % chars.length];
+      result += chars[(array[i] ?? 0) % chars.length] ?? "";
     }
     setPassword(result);
   }, [length, useUpper, useLower, useNumbers, useSymbols]);
@@ -1499,10 +1499,12 @@ function RandomNumberTool() {
   const [num, setNum] = useState<number | null>(42);
 
   const roll = () => {
+    const lo = Math.min(min, max);
+    const hi = Math.max(min, max);
     const array = new Uint32Array(1);
     crypto.getRandomValues(array);
-    const range = max - min + 1;
-    const val = min + (array[0] % range);
+    const range = hi - lo + 1;
+    const val = lo + ((array[0] ?? 0) % range);
     setNum(val);
   };
 

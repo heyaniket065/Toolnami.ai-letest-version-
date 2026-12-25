@@ -159,6 +159,7 @@ async function sendNotificationEmail(data: z.infer<typeof contactSchema>) {
   let anySent = false;
   for (let i = 0; i < NOTIFY_EMAILS.length; i++) {
     const to = NOTIFY_EMAILS[i];
+    if (!to) continue;
     if (i > 0) {
       await sleep(600);
     }

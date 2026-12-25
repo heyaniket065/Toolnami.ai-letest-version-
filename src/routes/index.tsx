@@ -2,7 +2,11 @@ import { useQuery } from "@tanstack/react-query";
 import { Link, createFileRoute, useNavigate } from "@tanstack/react-router";
 import {
   ArrowRight,
+  Check,
   Clock,
+  Coffee,
+  Copy,
+  Gamepad2,
   Gauge,
   Heart,
   Search,
@@ -16,12 +20,14 @@ import {
   Wand2,
 } from "lucide-react";
 import { useMemo, useState } from "react";
+import { toast } from "sonner";
 
 import { Reveal } from "@/components/site/reveal";
 import { CategoryIcon, ToolCard, ToolCardSkeleton } from "@/components/site/tool-card";
 import { LiveToolCard } from "@/components/tools/live-tool-card";
 import { HomepageReviewsSection } from "@/components/tools/tool-reviews";
 import { LIVE_TOOLS } from "@/lib/phase1-tools";
+import { DEVELOPER_UPI_ID, openSupportDialog, ORIGINAL_QR_PATH } from "@/lib/support-config";
 import { COMPLETE_TOOLS, getToolBySlug, type CompleteTool } from "@/lib/complete-tools";
 import {
   ALL_CATALOGUE_TOOLS,
@@ -107,6 +113,18 @@ function Home() {
   const navigate = useNavigate();
   const [term, setTerm] = useState("");
   const [activeShelf, setActiveShelf] = useState<string>("pdf");
+  const [upiCopied, setUpiCopied] = useState(false);
+
+  const copyUpiQuick = async () => {
+    try {
+      await navigator.clipboard.writeText(DEVELOPER_UPI_ID);
+      setUpiCopied(true);
+      toast.success("UPI ID copied — paste in GPay, PhonePe, or Paytm!");
+      window.setTimeout(() => setUpiCopied(false), 2200);
+    } catch {
+      toast.error(`Copy manually: ${DEVELOPER_UPI_ID}`);
+    }
+  };
 
   const { data: categories = [] } = useQuery(categoriesQuery);
   const { data: featured, isPending } = useQuery(featuredToolsQuery);
@@ -183,7 +201,7 @@ function Home() {
                 id="home-search-input"
                 value={term}
                 onChange={(e) => setTerm(e.target.value)}
-                placeholder="Search 96+ tools (or press ⌘K anywhere)..."
+                placeholder={`Search ${COMPLETE_TOOLS.length}+ tools & 24 games (or press ⌘K)...`}
                 className="h-11 w-full bg-transparent text-sm outline-none placeholder:text-muted-foreground sm:text-base"
               />
               <button
@@ -217,7 +235,7 @@ function Home() {
                 search={{ page: 1 }}
                 className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3.5 text-sm font-semibold text-accent-foreground shadow-soft transition-all hover:-translate-y-0.5 hover:shadow-lift active:scale-95 sm:w-auto"
               >
-                Explore All 96 Tools <ArrowRight className="size-4" />
+                Explore All {COMPLETE_TOOLS.length} Tools <ArrowRight className="size-4" />
               </Link>
               <button
                 type="button"
@@ -504,7 +522,7 @@ function Home() {
               search={{ page: 1 }}
               className="group inline-flex items-center gap-2 text-sm font-semibold text-primary"
             >
-              View all 100 tools
+              View all {COMPLETE_TOOLS.length} tools
               <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </div>
@@ -611,6 +629,48 @@ function Home() {
                   </div>
                 </Link>
               ))}
+            </div>
+          </div>
+        </Reveal>
+      </section>
+
+      {/* ToolNami Arcade (24 Games) Spotlight */}
+      <section className="mx-auto w-full max-w-6xl px-4 pb-16 sm:px-6">
+        <Reveal>
+          <div className="relative overflow-hidden rounded-3xl border border-border bg-gradient-to-br from-card via-card to-primary-soft/50 p-6 shadow-soft sm:p-8">
+            <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+              <div className="max-w-xl">
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-amber-300/70 bg-accent px-3 py-1 text-[11px] font-bold uppercase tracking-wider text-accent-foreground">
+                  <Gamepad2 className="size-3.5" /> ToolNami Arcade · 24 Games
+                </span>
+                <h2 className="mt-3 text-2xl font-bold text-foreground sm:text-3xl">
+                  Need a quick break? Play 24 free browser games
+                </h2>
+                <p className="mt-2 text-sm leading-relaxed text-muted-foreground sm:text-base">
+                  Chess, Ludo, Snakes &amp; Ladders, Neon Serpent, Block Breaker, Sudoku,
+                  Minesweeper, Typing Rush, and more — instant play with saved high scores.
+                </p>
+                <div className="mt-4 flex flex-wrap gap-2 text-xs font-semibold text-muted-foreground">
+                  {["Board & Strategy (8)", "Arcade & Reflex (8)", "Puzzle & Brain (8)"].map(
+                    (label) => (
+                      <span
+                        key={label}
+                        className="rounded-lg border border-border bg-background/80 px-2.5 py-1"
+                      >
+                        {label}
+                      </span>
+                    ),
+                  )}
+                </div>
+              </div>
+              <Link
+                to="/games"
+                className="inline-flex shrink-0 items-center justify-center gap-2 rounded-2xl bg-primary px-6 py-3.5 text-sm font-bold text-primary-foreground shadow-soft transition-all hover:-translate-y-0.5 hover:shadow-lift active:scale-95"
+              >
+                <Gamepad2 className="size-4" />
+                <span>Open Arcade Hub</span>
+                <ArrowRight className="size-4" />
+              </Link>
             </div>
           </div>
         </Reveal>
@@ -817,6 +877,66 @@ function Home() {
         </div>
       </section>
 
+      {/* Support Indie Developer — UPI Donation Banner */}
+      <section className="mx-auto w-full max-w-6xl px-4 pt-12 sm:px-6">
+        <Reveal>
+          <div className="overflow-hidden rounded-3xl border border-amber-300/60 bg-gradient-to-br from-amber-50/90 via-card to-primary-soft/40 p-6 shadow-soft dark:border-amber-700/40 dark:from-amber-950/30 dark:via-card dark:to-card sm:p-8">
+            <div className="flex flex-col gap-6 md:flex-row md:items-center md:justify-between">
+              <div className="flex items-start gap-4 sm:items-center">
+                <div className="shrink-0 overflow-hidden rounded-2xl border-2 border-amber-300/70 bg-white p-1.5 shadow-sm">
+                  <img
+                    src={ORIGINAL_QR_PATH}
+                    alt="PhonePe UPI QR code for ToolNami developer"
+                    className="size-20 rounded-xl object-contain sm:size-24"
+                  />
+                </div>
+                <div className="min-w-0">
+                  <span className="inline-flex items-center gap-1.5 rounded-full bg-accent px-2.5 py-0.5 text-[11px] font-bold text-accent-foreground">
+                    <Coffee className="size-3" /> Support Indie Dev
+                  </span>
+                  <h2 className="mt-2 text-lg font-bold text-foreground sm:text-2xl">
+                    Enjoying ToolNami? Fuel the next update
+                  </h2>
+                  <p className="mt-1 max-w-lg text-xs leading-relaxed text-muted-foreground sm:text-sm">
+                    100% free tools and 24 games with zero login walls. Support directly via
+                    PhonePe, GPay, Paytm, or any UPI app.
+                  </p>
+                  <div className="mt-3 flex flex-wrap items-center gap-2">
+                    <button
+                      type="button"
+                      onClick={copyUpiQuick}
+                      className="inline-flex items-center gap-1.5 rounded-xl border border-border bg-background px-3 py-1.5 font-mono text-xs font-bold text-foreground transition-colors hover:border-primary/50 hover:text-primary cursor-pointer"
+                    >
+                      <span>{DEVELOPER_UPI_ID}</span>
+                      {upiCopied ? (
+                        <Check className="size-3.5 text-emerald-500" />
+                      ) : (
+                        <Copy className="size-3.5 text-muted-foreground" />
+                      )}
+                    </button>
+                    <Link
+                      to="/support"
+                      className="text-xs font-semibold text-primary hover:underline"
+                    >
+                      Full Support Page →
+                    </Link>
+                  </div>
+                </div>
+              </div>
+
+              <button
+                type="button"
+                onClick={openSupportDialog}
+                className="inline-flex shrink-0 items-center justify-center gap-2 rounded-2xl bg-accent px-6 py-3.5 text-sm font-bold text-accent-foreground shadow-soft transition-all hover:-translate-y-0.5 hover:shadow-lift active:scale-95 cursor-pointer"
+              >
+                <Coffee className="size-4" />
+                <span>Donate via UPI</span>
+              </button>
+            </div>
+          </div>
+        </Reveal>
+      </section>
+
       {/* Explore all CTA */}
       <section className="mx-auto w-full max-w-6xl px-4 py-12 sm:px-6">
         <Reveal>
@@ -825,14 +945,15 @@ function Home() {
               The whole toolbox is one tap away
             </h2>
             <p className="mx-auto mt-4 max-w-lg text-sm text-muted-foreground sm:text-base">
-              Search the full directory of 100 tools, filter by category, or press ⌘K from anywhere.
+              Search the full directory of {COMPLETE_TOOLS.length} tools and 24 arcade games, filter
+              by category, or press ⌘K from anywhere.
             </p>
             <Link
               to="/tools"
               search={{ page: 1 }}
               className="mt-8 inline-flex items-center justify-center gap-2 rounded-xl bg-primary px-7 py-3.5 text-sm font-semibold text-primary-foreground shadow-soft transition-all hover:-translate-y-0.5 hover:shadow-lift active:scale-95"
             >
-              Explore All 100 Tools <ArrowRight className="size-4" />
+              Explore All {COMPLETE_TOOLS.length} Tools <ArrowRight className="size-4" />
             </Link>
           </div>
         </Reveal>

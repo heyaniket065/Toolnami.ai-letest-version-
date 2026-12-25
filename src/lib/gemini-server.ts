@@ -5,7 +5,7 @@ let aiClient: GoogleGenAI | null = null;
 
 function getGeminiClient(): GoogleGenAI | null {
   if (!aiClient) {
-    const apiKey = process.env.GEMINI_API_KEY;
+    const apiKey = process.env["GEMINI_API_KEY"];
     if (!apiKey) return null;
     aiClient = new GoogleGenAI({
       apiKey,
@@ -20,7 +20,7 @@ function getGeminiClient(): GoogleGenAI | null {
 }
 
 const SYSTEM_PROMPT = `
-You are the official on-site AI Copilot & Expert Assistant for ToolNami (toolnami.com), a flagship suite of 100 free online tools for PDF, Image, Text, Developer, SEO, Calculators, Utility, and AI workflows.
+You are the official on-site AI Copilot & Expert Assistant for ToolNami (toolnami.ai.studio), a flagship suite of 102+ free online tools and 24 arcade games for PDF, Image, Text, Developer, SEO, Calculators, Utility, and AI workflows.
 
 KEY CAPABILITIES & BEHAVIOR:
 1. Multilingual Fluency: Respond fluently in the language the user writes in — English, Marathi (मराठी), Hinglish/Marathi-in-Latin-script (e.g. "mala pdf compress karaychi ahe", "image generate kar"), Hindi (हिंदी), or any other language.

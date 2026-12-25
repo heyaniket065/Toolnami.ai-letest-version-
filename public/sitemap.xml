@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://toolnami.ai.studio/</loc>
     <lastmod>2026-10-28</lastmod>
@@ -13,16 +14,38 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://toolnami.ai.studio/games</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://toolnami.ai.studio/support</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://toolnami.ai.studio/about</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/aistudio/file_00000000ef308230860533e68803beb0_b1e5b74e.png</image:loc>
+      <image:title>Aniket Bhalerao — Creator &amp; Founder of LuminaLM and ToolNami</image:title>
+      <image:caption>Aniket Bhalerao, Founder of ToolNami and LuminaLM</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/contact</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/aistudio/file_00000000ef308230860533e68803beb0_b1e5b74e.png</image:loc>
+      <image:title>Aniket Bhalerao — Official Founder Portrait</image:title>
+      <image:caption>Aniket Bhalerao, Creator, Founder &amp; Digital Innovator at LuminaLM and ToolNami</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/privacy-policy</loc>
