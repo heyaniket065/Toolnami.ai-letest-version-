@@ -1,0 +1,206 @@
+# ToolNami
+
+> Free, fast, privacy-first browser-based platform offering 102+ online utilities (PDF, Image, Text, Developer, SEO, Financial Calculators, Utility, and AI tools) plus 24 instant-play browser mini-games — no installs, no watermarks, and no mandatory sign-up.
+
+## About ToolNami & Creator
+
+- **Website:** https://toolnami.ai.studio
+- **Creator & Founder:** Aniket Bhalerao (LuminaLM — Think Better. Build Better.)
+- **Contact & Profile:** https://toolnami.ai.studio/contact
+- **About Page:** https://toolnami.ai.studio/about
+- **Support / UPI Donations:** https://toolnami.ai.studio/support
+- **Full Tools Directory:** https://toolnami.ai.studio/tools
+- **ToolNami Arcade (24 Games):** https://toolnami.ai.studio/games
+- **Privacy Policy:** https://toolnami.ai.studio/privacy-policy
+- **Terms & Disclaimer:** https://toolnami.ai.studio/terms
+- **XML Sitemap:** https://toolnami.ai.studio/sitemap.xml
+- **Email:** aniketbhalerao065@gmail.com | support.neoluxetrust@gmail.com
+- **Key Advantage:** Core PDF, image, text, calculator, SEO, and developer tools process files locally in the browser for speed and privacy.
+
+## Tool Categories Overview
+
+- [PDF Tools](https://toolnami.ai.studio/tools?category=pdf): Compress, merge, split, convert, and protect PDF files directly in your browser.
+- [Image Tools](https://toolnami.ai.studio/tools?category=image): Compress, resize, crop, convert formats, and remove backgrounds with zero quality loss.
+- [Text Tools](https://toolnami.ai.studio/tools?category=text): Word counter, case converter, text cleaning, formatting, and analysis utilities.
+- [Developer Tools](https://toolnami.ai.studio/tools?category=developer): QR codes, JSON formatter, Base64, UUIDs, cryptographic hashes, and minifiers.
+- [SEO Tools](https://toolnami.ai.studio/tools?category=seo): Generate meta tags, sitemaps, robots.txt, and analyze keyword density for search rankings.
+- [Calculators](https://toolnami.ai.studio/tools?category=calculator): Precise financial, health, and math calculators for age, BMI, percentages, EMI, and GST.
+- [Utility Tools](https://toolnami.ai.studio/tools?category=utility): Everyday helpers for unit conversion, global timezones, color spaces, and internet speed.
+- [AI Tools](https://toolnami.ai.studio/tools?category=ai): AI image generation, content writing, summarization, code assistance, emails, titles, and captions.
+
+## Complete Tools Index (102 Tools)
+
+### PDF Tools (15)
+
+- [PDF Compressor](https://toolnami.ai.studio/tools/pdf-compressor): Reduce PDF file size by up to 90% while keeping high visual clarity.
+- [PDF Merge](https://toolnami.ai.studio/tools/pdf-merge): Combine multiple PDF documents into a single consolidated file in seconds.
+- [PDF Split](https://toolnami.ai.studio/tools/pdf-split): Extract specific pages or divide large PDF documents into smaller individual files.
+- [PDF Converter](https://toolnami.ai.studio/tools/pdf-converter): Convert documents and images to and from PDF format with high accuracy.
+- [PDF to JPG](https://toolnami.ai.studio/tools/pdf-to-jpg): Extract PDF pages and convert them into high-resolution JPG images.
+- [JPG to PDF](https://toolnami.ai.studio/tools/jpg-to-pdf): Transform multiple JPG, PNG, and WebP images into a clean, unified PDF file.
+- [PDF to Word](https://toolnami.ai.studio/tools/pdf-to-word): Convert PDF documents into editable Word (DOCX) files while preserving text layout.
+- [Word to PDF](https://toolnami.ai.studio/tools/word-to-pdf): Convert DOCX and Word documents into crisp, standardized PDF documents.
+- [PDF to Text](https://toolnami.ai.studio/tools/pdf-to-text): Extract clean, raw text content from any PDF document for analysis and editing.
+- [PDF Rotate](https://toolnami.ai.studio/tools/pdf-rotate): Rotate upside-down or sideways PDF pages by 90, 180, or 270 degrees permanently.
+- [PDF Unlock](https://toolnami.ai.studio/tools/pdf-unlock): Remove permissions passwords and restrictions on printing, copying, or modifying.
+- [PDF Protect](https://toolnami.ai.studio/tools/pdf-protect): Encrypt your PDF with standard 128-bit or 256-bit AES password protection.
+- [PDF Watermark](https://toolnami.ai.studio/tools/pdf-watermark): Stamp custom confidential text or branding watermarks across your PDF pages.
+- [PDF Page Number](https://toolnami.ai.studio/tools/pdf-page-number): Insert clean, professional page numbers into headers or footers of your PDF.
+- [PDF Organize Pages](https://toolnami.ai.studio/tools/pdf-organize-pages): Visually reorder, delete, duplicate, or rotate individual pages in your PDF.
+
+### Image Tools (20)
+
+- [Image Compressor](https://toolnami.ai.studio/tools/image-compressor): Compress JPEG, PNG, and WebP images by up to 80% without visible loss.
+- [Image Size Reducer in KB](https://toolnami.ai.studio/tools/image-size-reducer): Reduce photo file size to exact target KB (e.g. 1MB to 200KB, 100KB, or 50KB) online.
+- [Image Resizer](https://toolnami.ai.studio/tools/image-resizer): Resize photos to exact pixel width, height, or percentage while locking aspect ratio.
+- [Image Cropper](https://toolnami.ai.studio/tools/image-cropper): Crop images with custom aspect ratios, freeform framing, and square avatars.
+- [Image Converter](https://toolnami.ai.studio/tools/image-converter): Convert photos across JPG, PNG, WebP, GIF, BMP, and SVG formats effortlessly.
+- [JPG to PNG](https://toolnami.ai.studio/tools/jpg-to-png): Convert compressed JPG files into lossless PNG format with transparency readiness.
+- [PNG to JPG](https://toolnami.ai.studio/tools/png-to-jpg): Convert large PNG graphics into lightweight, highly compatible JPG files.
+- [PNG to WebP](https://toolnami.ai.studio/tools/png-to-webp): Convert PNG images to Google WebP format for modern website speed acceleration.
+- [WebP to PNG](https://toolnami.ai.studio/tools/webp-to-png): Convert modern WebP images back into standard, universal PNG format.
+- [Image Upscaler](https://toolnami.ai.studio/tools/image-upscaler): Enhance resolution and upscale small or pixelated images by 2x or 4x cleanly.
+- [Background Remover](https://toolnami.ai.studio/tools/image-background-remover): Remove image backgrounds automatically to create transparent PNG cutouts.
+- [Image Blur](https://toolnami.ai.studio/tools/image-blur): Apply Gaussian blur to images or censor sensitive areas like license plates and faces.
+- [Image Sharpen](https://toolnami.ai.studio/tools/image-sharpen): Sharpen soft or slightly out-of-focus photos by boosting edge contrast.
+- [Image Rotate](https://toolnami.ai.studio/tools/image-rotate): Rotate photos by 90°, 180°, 270°, or any custom degree angle smoothly.
+- [Image Flip](https://toolnami.ai.studio/tools/image-flip): Mirror photos horizontally or vertically to correct selfie angles or create symmetries.
+- [Image Color Picker](https://toolnami.ai.studio/tools/image-color-picker): Sample any pixel color from your images and copy HEX, RGB, HSL, and CMYK codes.
+- [JPG to WebP Converter](https://toolnami.ai.studio/tools/jpg-to-webp): Convert JPG and JPEG images to lightweight WebP format to speed up web pages.
+- [SVG to PNG Converter](https://toolnami.ai.studio/tools/svg-to-png): Convert vector SVG graphics into high-resolution transparent PNG images.
+- [Image Watermark Adder](https://toolnami.ai.studio/tools/image-watermark): Add custom text or logo watermarks to your photos to protect your intellectual property.
+- [Aspect Ratio Calculator](https://toolnami.ai.studio/tools/aspect-ratio-calculator): Calculate simplified screen and image aspect ratios (16:9, 4:3, 9:16, 1:1) from any pixel width and height.
+
+### Text Tools (11)
+
+- [Word Counter](https://toolnami.ai.studio/tools/word-counter): Count words, characters, sentences, paragraphs, and estimated reading time live.
+- [Character Counter](https://toolnami.ai.studio/tools/character-counter): Check exact character count with and without spaces for social media post limits.
+- [Case Converter](https://toolnami.ai.studio/tools/case-converter): Convert text instantly into UPPERCASE, lowercase, Title Case, camelCase, and snake_case.
+- [Text Cleaner](https://toolnami.ai.studio/tools/text-cleaner): Remove extra spaces, tabs, line breaks, emojis, and unwanted formatting from messy text.
+- [Text Formatter](https://toolnami.ai.studio/tools/text-formatter): Beautify, indent, wrap, and format raw text, Markdown, and tabular information.
+- [Remove Duplicate Lines](https://toolnami.ai.studio/tools/remove-duplicate-lines): Deduplicate lists, emails, keywords, and code lines while preserving original order.
+- [Text Sorter](https://toolnami.ai.studio/tools/text-sorter): Sort text lists alphabetically (A-Z or Z-A), numerically, by length, or randomly.
+- [Find & Replace](https://toolnami.ai.studio/tools/find-replace): Search and replace words, phrases, or complex Regular Expressions across large texts.
+- [Line Counter](https://toolnami.ai.studio/tools/line-counter): Count total lines, empty lines, and non-empty lines with line-numbered display.
+- [Random Text Generator](https://toolnami.ai.studio/tools/random-text-generator): Generate custom Lorem Ipsum, mock paragraphs, words, or sentences for design mockups.
+- [Text Diff Checker](https://toolnami.ai.studio/tools/diff-checker): Compare two versions of text or source code side-by-side to highlight line additions, removals, and edits.
+
+### SEO Tools (5)
+
+- [Meta Tag Generator](https://toolnami.ai.studio/tools/meta-tag-generator): Generate complete SEO meta tags, OpenGraph cards, and Twitter tags for your website.
+- [Sitemap Generator](https://toolnami.ai.studio/tools/sitemap-generator): Create standard XML sitemaps to help Google and Bing index all your web pages.
+- [Robots.txt Generator](https://toolnami.ai.studio/tools/robots-txt-generator): Create and customize your robots.txt file to guide search engine crawlers safely.
+- [Keyword Density Checker](https://toolnami.ai.studio/tools/keyword-density-checker): Analyze text or webpage keyword frequency to prevent SEO keyword stuffing.
+- [Open Graph Generator](https://toolnami.ai.studio/tools/open-graph-generator): Generate and preview Facebook, Twitter, and LinkedIn social preview cards.
+
+### Calculators (11)
+
+- [Age Calculator](https://toolnami.ai.studio/tools/age-calculator): Calculate exact age in years, months, days, hours, and find upcoming birthdays.
+- [BMI Calculator](https://toolnami.ai.studio/tools/bmi-calculator): Calculate Body Mass Index (BMI) and health category in metric or imperial units.
+- [Percentage Calculator](https://toolnami.ai.studio/tools/percentage-calculator): Calculate percentage increases, percentage decreases, differences, and fractions.
+- [EMI Calculator](https://toolnami.ai.studio/tools/emi-calculator): Calculate monthly loan EMI payments, total interest, and amortization breakdown.
+- [GST Calculator](https://toolnami.ai.studio/tools/gst-calculator): Calculate GST-inclusive and GST-exclusive amounts with standard tax slab rates.
+- [Discount Calculator](https://toolnami.ai.studio/tools/discount-calculator): Find exact discounted prices, percentage savings, and sale bargains quickly.
+- [Loan Calculator](https://toolnami.ai.studio/tools/loan-calculator): Estimate total borrowing costs, monthly payments, and interest across loan terms.
+- [Investment Calculator](https://toolnami.ai.studio/tools/investment-calculator): Forecast compound interest returns, capital growth, and wealth accumulation.
+- [Free Invoice Generator](https://toolnami.ai.studio/tools/invoice-generator): Create, customize, and print professional invoices with automated tax and GST calculations.
+- [Compound Interest Calculator](https://toolnami.ai.studio/tools/compound-interest-calculator): Calculate long-term wealth compounding across initial deposits and recurring monthly contributions.
+- [In-Hand Salary Calculator](https://toolnami.ai.studio/tools/salary-calculator): Estimate your monthly take-home pay, provident fund deductions, and annual tax from your gross CTC.
+
+### Developer Tools (20)
+
+- [QR Code Generator](https://toolnami.ai.studio/tools/qr-code-generator): Generate custom 2D QR codes for URLs, WiFi networks, vCards, text, and email.
+- [Barcode Generator](https://toolnami.ai.studio/tools/barcode-generator): Generate retail and logistics barcodes (CODE-128, EAN-13, UPC-A, ITF) online.
+- [Password Generator](https://toolnami.ai.studio/tools/password-generator): Generate ultra-secure, cryptographically random passwords with custom entropy.
+- [UUID Generator](https://toolnami.ai.studio/tools/uuid-generator): Generate RFC 4122 compliant Version 4 (v4) random Universally Unique Identifiers.
+- [JSON Formatter](https://toolnami.ai.studio/tools/json-formatter): Beautify, validate, inspect, and fix minified JSON data with syntax highlighting.
+- [JSON Validator](https://toolnami.ai.studio/tools/json-validator): Validate JSON syntax according to strict RFC 8259 specs with detailed error markers.
+- [XML Formatter](https://toolnami.ai.studio/tools/xml-formatter): Format and indent raw XML, SVG, and HTML documents with consistent hierarchy.
+- [Base64 Encode](https://toolnami.ai.studio/tools/base64-encode): Encode plaintext, JSON, or binary files into standard RFC 4648 Base64 strings.
+- [Base64 Decode](https://toolnami.ai.studio/tools/base64-decode): Decode Base64 encoded strings back into human-readable plaintext or files.
+- [URL Encoder](https://toolnami.ai.studio/tools/url-encoder): Encode query parameters and special characters into percent-encoded RFC 3986 URLs.
+- [URL Decoder](https://toolnami.ai.studio/tools/url-decoder): Decode percent-encoded `%20` hex strings back into readable URL addresses.
+- [Hash Generator](https://toolnami.ai.studio/tools/hash-generator): Compute cryptographic hashes including SHA-256, SHA-512, SHA-1, and MD5.
+- [HTML Formatter](https://toolnami.ai.studio/tools/html-formatter): Format, beautify, and indent HTML markup with clean hierarchical nesting.
+- [CSS Minifier](https://toolnami.ai.studio/tools/css-minifier): Minify CSS stylesheets by stripping comments and redundant whitespace for speed.
+- [JavaScript Minifier](https://toolnami.ai.studio/tools/javascript-minifier): Compress JavaScript files by removing whitespace, comments, and unused tokens.
+- [JSON to CSV Converter](https://toolnami.ai.studio/tools/json-to-csv): Convert JSON datasets and API responses into downloadable CSV spreadsheets.
+- [Markdown to HTML Converter](https://toolnami.ai.studio/tools/markdown-to-html): Convert Markdown syntax into clean, semantic HTML code with real-time side-by-side output.
+- [CSV to JSON Converter](https://toolnami.ai.studio/tools/csv-to-json): Transform comma-separated CSV spreadsheet rows into structured JSON object arrays.
+- [JWT Token Decoder](https://toolnami.ai.studio/tools/jwt-decoder): Decode JSON Web Tokens (JWT) locally to inspect header algorithms, payload claims, and timestamps.
+- [Cron Expression Generator](https://toolnami.ai.studio/tools/cron-expression-generator): Build and validate 5-field cron schedule expressions for Linux crontabs, GitHub Actions, and cloud jobs.
+
+### Utility Tools (9)
+
+- [Unit Converter](https://toolnami.ai.studio/tools/unit-converter): Convert measurements across length, weight, area, volume, temperature, and speed.
+- [Time Converter](https://toolnami.ai.studio/tools/time-converter): Convert times across world timezones (UTC, EST, PST, GMT, IST) with daylight savings.
+- [Currency Converter](https://toolnami.ai.studio/tools/currency-converter): Convert world currencies with benchmark international exchange rates.
+- [Random Number Generator](https://toolnami.ai.studio/tools/random-number-generator): Generate true random numbers in any custom min-max range for raffles and games.
+- [Dice Roller](https://toolnami.ai.studio/tools/dice-roller): Roll virtual dice for tabletop RPGs, board games, and decision making (D4, D6, D20, D100).
+- [Color Converter](https://toolnami.ai.studio/tools/color-converter): Convert colors between HEX, RGB, HSL, HSV, and CMYK color spaces with live preview.
+- [Internet Speed Test](https://toolnami.ai.studio/tools/internet-speed-test): Test download speed, upload speed, latency (ping), and network jitter in your browser.
+- [Pomodoro Focus Timer](https://toolnami.ai.studio/tools/pomodoro-timer): Boost deep work and study productivity with structured 25-minute focus intervals and timed breaks.
+- [Stopwatch & Lap Timer](https://toolnami.ai.studio/tools/stopwatch-timer): Measure elapsed time with millisecond precision and record unlimited split laps.
+
+### AI Tools (11)
+
+- [AI Content Writer](https://toolnami.ai.studio/tools/ai-content-writer): Generate high-quality paragraphs, marketing copy, and articles with smart AI.
+- [AI Blog Generator](https://toolnami.ai.studio/tools/ai-blog-generator): Draft complete structured blog posts with engaging introductions, headings, and conclusions.
+- [AI Title Generator](https://toolnami.ai.studio/tools/ai-title-generator): Brainstorm high-converting, click-worthy titles for YouTube videos, articles, and products.
+- [AI Caption Generator](https://toolnami.ai.studio/tools/ai-caption-generator): Create viral, engaging captions for Instagram, TikTok, LinkedIn, and Twitter.
+- [AI Hashtag Generator](https://toolnami.ai.studio/tools/ai-hashtag-generator): Discover trending, relevant hashtags for Instagram, YouTube Shorts, and TikTok reach.
+- [AI Image Generator](https://toolnami.ai.studio/tools/ai-image-generator): Generate high-resolution AI art, 3D octane renders, digital illustrations, and social banners from text prompts.
+- [AI Summarizer & Paraphraser](https://toolnami.ai.studio/tools/ai-summarizer): Condense long articles, research papers, and meeting notes into executive bullet points, TL;DR briefs, or paraphrased prose.
+- [AI Code Generator & Explainer](https://toolnami.ai.studio/tools/ai-code-assistant): Generate clean code snippets, debug errors, write SQL queries, and explain complex algorithms step-by-step.
+- [AI Email & Cover Letter Writer](https://toolnami.ai.studio/tools/ai-email-writer): Draft high-converting cold emails, client proposals, job application cover letters, and polite follow-ups in seconds.
+- [AutoCastify — YouTube AI & Auto-Uploader](https://toolnami.ai.studio/tools/autocastify-youtube-automation): Currently unavailable — please try our upgraded flagship tool, Xphantor Studio, instead.
+- [Xphantor Studio](https://toolnami.ai.studio/tools/xphantor-studio): All-in-One Google Drive to YouTube Auto-Uploader, AI Metadata & Bulk SEO Studio.
+
+## ToolNami Arcade — Browser Mini-Games (24 Games)
+
+All games run client-side inside [https://toolnami.ai.studio/games](https://toolnami.ai.studio/games) with mobile touch support and LocalStorage high scores.
+
+### Board & Strategy (7)
+
+- **Mini Chess** (https://toolnami.ai.studio/games): Full 8x8 chess with legal highlights, checkmate detection, Undo & smart AI.
+- **Ludo Classic** (https://toolnami.ai.studio/games): Colorful 4-player board with animated dice, safe stars, captures & AI bots.
+- **Snakes & Ladders** (https://toolnami.ai.studio/games): Classic 100-square race with SVG snakes, ladders, animated dice & 4 players.
+- **Checkers / Draughts** (https://toolnami.ai.studio/games): 8x8 diagonal jumps, multi-jump combos, king promotion & smart AI.
+- **Connect 4** (https://toolnami.ai.studio/games): Drop discs in a 7x6 grid with win-line highlights, smart AI & 2P mode.
+- **Tic-Tac-Toe AI** (https://toolnami.ai.studio/games): Crisp X/O grid featuring Unbeatable Minimax AI & 2-player local mode.
+- **RPS Arena** (https://toolnami.ai.studio/games): Best-of-5 Rock Paper Scissors showdown with animated hands & streaks.
+
+### Arcade (7)
+
+- **Carrom Lite** (https://toolnami.ai.studio/games): Physics disc-striking board with aim drag-line, pockets & touch slingshot.
+- **Neon Serpent** (https://toolnami.ai.studio/games): Wall-wrap toggle, speed levels & crisp swipe/arrow Snake arcade.
+- **Block Breaker** (https://toolnami.ai.studio/games): Breakout arcade with power-ups, multi-hit bricks & mobile touch-drag.
+- **Flappy Cloud** (https://toolnami.ai.studio/games): One-tap physics flight styled in ToolNami's crisp blue & white sky.
+- **Space Defender** (https://toolnami.ai.studio/games): Retro top-down shooter with enemy waves & auto-fire mobile toggle.
+- **Air Hockey / Neon Pong** (https://toolnami.ai.studio/games): Fast paddle duel against AI or 2-player split touch screen.
+- **Dino Dash** (https://toolnami.ai.studio/games): Minimalist endless runner with day/night cycle & smooth speed ramp.
+
+### Puzzle (6)
+
+- **2048 Slide** (https://toolnami.ai.studio/games): Smooth 4x4 sliding puzzle with swipe controls, Undo & tile animations.
+- **Sudoku** (https://toolnami.ai.studio/games): Easy/Medium/Hard 9x9 grids with pencil notes, error checks & timer.
+- **Minesweeper** (https://toolnami.ai.studio/games): Classic tile sweep with flood-fill reveals & mobile flag toggle.
+- **Card Flip Match** (https://toolnami.ai.studio/games): Clean icon-matching memory grid (4x4 & 6x6) with move counter.
+- **Sliding 15-Puzzle** (https://toolnami.ai.studio/games): Classic 4x4 numbered tile slider with solvable shuffle & move tracker.
+- **Math Blitz** (https://toolnami.ai.studio/games): 60-second rapid mental arithmetic with streak multipliers.
+
+### Reflex & Speed (4)
+
+- **Reflex Strike** (https://toolnami.ai.studio/games): Millisecond reaction test with 5-round averages & rank badges.
+- **Whack-a-Bug** (https://toolnami.ai.studio/games): Developer-themed 30-second reflex game tapping popping code bugs.
+- **Memory Pulse** (https://toolnami.ai.studio/games): 4-color Simon Says sequence challenge with Web Audio musical tones.
+- **Typing Rush** (https://toolnami.ai.studio/games): 60-second WPM & accuracy speed test with Word Scramble mode.
+
+## Optional / Ecosystem Links
+
+- [Xphantor Studio](https://xphantor.ai.studio): Google Drive to YouTube auto-uploader, AI metadata & bulk SEO studio.
+- [AutoCastify](https://autocastify.ai.studio): AI-powered YouTube automation and publishing studio.
+- [Aniket Bhalerao Portfolio](https://sites.google.com/view/aniketbhalerao): Official creator portal and biography.
+- [GitHub](https://github.com/heyaniket065): Open-source projects by Aniket Bhalerao.
+- [YouTube (@luminalm065)](https://youtube.com/@luminalm065): LuminaLM channel.
+- [LinkedIn](https://www.linkedin.com/in/aniket-bhalerao-o07): Professional profile.

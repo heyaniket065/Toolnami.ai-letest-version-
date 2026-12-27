@@ -3,6 +3,7 @@ import { ArrowRight, Coffee, Heart, Server, ShieldCheck, Sparkles, Zap } from "l
 
 import { Reveal } from "@/components/site/reveal";
 import { SupportPanel } from "@/components/site/support-dialog";
+import { DEFAULT_OG_IMAGE_ALT, DEFAULT_OG_IMAGE_URL } from "@/lib/seo-config";
 
 export const Route = createFileRoute("/support")({
   head: () => ({
@@ -22,6 +23,19 @@ export const Route = createFileRoute("/support")({
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://toolnami.ai.studio/support" },
+      { property: "og:image", content: DEFAULT_OG_IMAGE_URL },
+      { property: "og:image:alt", content: DEFAULT_OG_IMAGE_ALT },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:site", content: "@Instgram136" },
+      { name: "twitter:creator", content: "@Instgram136" },
+      { name: "twitter:title", content: "Support ToolNami — Donate via UPI" },
+      {
+        name: "twitter:description",
+        content:
+          "Every contribution helps maintain servers and build next-gen 2027 browser tools for everyone.",
+      },
+      { name: "twitter:image", content: DEFAULT_OG_IMAGE_URL },
+      { name: "twitter:image:alt", content: DEFAULT_OG_IMAGE_ALT },
     ],
     links: [{ rel: "canonical", href: "https://toolnami.ai.studio/support" }],
   }),

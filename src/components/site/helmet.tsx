@@ -3,8 +3,9 @@ import { useEffect, useMemo } from "react";
 
 import { getToolBySlug } from "@/lib/complete-tools";
 import { SITE_GLOBAL_KEYWORDS } from "@/lib/tool-seo-keywords";
+import { DEFAULT_OG_IMAGE_URL, SITE_URL } from "@/lib/seo-config";
 
-const SITE_BASE_URL = "https://toolnami.ai.studio";
+const SITE_BASE_URL = SITE_URL;
 const DEFAULT_ROBOTS =
   "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1";
 
@@ -16,7 +17,7 @@ interface PageSeoMeta {
   ogImage: string;
 }
 
-const FOUNDER_PHOTO_URL = `${SITE_BASE_URL}/assets/aistudio/file_00000000ef308230860533e68803beb0_b1e5b74e.png`;
+const FOUNDER_PHOTO_URL = DEFAULT_OG_IMAGE_URL;
 
 const STATIC_PAGE_META: Record<
   string,
@@ -133,7 +134,7 @@ function resolvePageSeo(pathname: string): PageSeoMeta {
     description: staticMeta.description,
     keywords: staticMeta.keywords || SITE_GLOBAL_KEYWORDS.join(", "),
     canonicalUrl,
-    ogImage: staticMeta.ogImage || `${SITE_BASE_URL}/assets/tools/3d-pdf-compressor.png`,
+    ogImage: staticMeta.ogImage || DEFAULT_OG_IMAGE_URL,
   };
 }
 

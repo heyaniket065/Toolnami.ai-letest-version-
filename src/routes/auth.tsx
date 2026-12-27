@@ -6,6 +6,7 @@ import { z } from "zod";
 
 import { Logo } from "@/components/site/logo";
 import { useAuth } from "@/hooks/use-auth";
+import { DEFAULT_OG_IMAGE_ALT, DEFAULT_OG_IMAGE_URL } from "@/lib/seo-config";
 
 type Mode = "login" | "signup" | "forgot";
 
@@ -31,7 +32,8 @@ export const Route = createFileRoute("/auth")({
         property: "og:description",
         content: "Save favorites and sync preferences with a free ToolNami account.",
       },
-      { property: "og:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      { property: "og:image", content: DEFAULT_OG_IMAGE_URL },
+      { property: "og:image:alt", content: DEFAULT_OG_IMAGE_ALT },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Instgram136" },
       { name: "twitter:creator", content: "@Instgram136" },
@@ -40,7 +42,8 @@ export const Route = createFileRoute("/auth")({
         name: "twitter:description",
         content: "Save favorites and sync preferences with a free ToolNami account.",
       },
-      { name: "twitter:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      { name: "twitter:image", content: DEFAULT_OG_IMAGE_URL },
+      { name: "twitter:image:alt", content: DEFAULT_OG_IMAGE_ALT },
     ],
     links: [{ rel: "canonical", href: "https://toolnami.ai.studio/auth" }],
   }),

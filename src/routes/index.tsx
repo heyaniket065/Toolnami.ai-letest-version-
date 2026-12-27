@@ -28,6 +28,7 @@ import { LiveToolCard } from "@/components/tools/live-tool-card";
 import { HomepageReviewsSection } from "@/components/tools/tool-reviews";
 import { LIVE_TOOLS } from "@/lib/phase1-tools";
 import { DEVELOPER_UPI_ID, openSupportDialog, ORIGINAL_QR_PATH } from "@/lib/support-config";
+import { DEFAULT_OG_IMAGE_ALT, DEFAULT_OG_IMAGE_URL } from "@/lib/seo-config";
 import { COMPLETE_TOOLS, getToolBySlug, type CompleteTool } from "@/lib/complete-tools";
 import {
   ALL_CATALOGUE_TOOLS,
@@ -65,7 +66,8 @@ export const Route = createFileRoute("/")({
         content:
           "One bright, uncluttered home for the everyday tools you keep searching for. 100% free, fast, and browser-based.",
       },
-      { property: "og:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      { property: "og:image", content: DEFAULT_OG_IMAGE_URL },
+      { property: "og:image:alt", content: DEFAULT_OG_IMAGE_ALT },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Instgram136" },
       { name: "twitter:creator", content: "@Instgram136" },
@@ -75,7 +77,8 @@ export const Route = createFileRoute("/")({
         content:
           "One bright, uncluttered home for the everyday tools you keep searching for. 100% free, fast, and browser-based.",
       },
-      { name: "twitter:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      { name: "twitter:image", content: DEFAULT_OG_IMAGE_URL },
+      { name: "twitter:image:alt", content: DEFAULT_OG_IMAGE_ALT },
     ],
     links: [{ rel: "canonical", href: "https://toolnami.ai.studio/" }],
   }),

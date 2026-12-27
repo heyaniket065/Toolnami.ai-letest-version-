@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 
 import { LegalPage } from "@/components/site/legal-page";
+import { DEFAULT_OG_IMAGE_ALT, DEFAULT_OG_IMAGE_URL } from "@/lib/seo-config";
 
 export const Route = createFileRoute("/privacy-policy")({
   head: () => ({
@@ -23,7 +24,8 @@ export const Route = createFileRoute("/privacy-policy")({
         property: "og:description",
         content: "Read how ToolNami collects, uses, and protects your information.",
       },
-      { property: "og:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      { property: "og:image", content: DEFAULT_OG_IMAGE_URL },
+      { property: "og:image:alt", content: DEFAULT_OG_IMAGE_ALT },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Instgram136" },
       { name: "twitter:creator", content: "@Instgram136" },
@@ -32,7 +34,8 @@ export const Route = createFileRoute("/privacy-policy")({
         name: "twitter:description",
         content: "Read how ToolNami collects, uses, and protects your information.",
       },
-      { name: "twitter:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      { name: "twitter:image", content: DEFAULT_OG_IMAGE_URL },
+      { name: "twitter:image:alt", content: DEFAULT_OG_IMAGE_ALT },
     ],
     links: [{ rel: "canonical", href: "https://toolnami.ai.studio/privacy-policy" }],
   }),

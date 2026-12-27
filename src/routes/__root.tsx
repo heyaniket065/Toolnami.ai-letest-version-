@@ -20,6 +20,7 @@ import { BackToTopButton } from "@/components/site/scroll-progress-and-top";
 import { AiAssistant } from "@/components/ai-assistant";
 import { Toaster } from "@/components/ui/sonner";
 import { AuthProvider } from "@/hooks/use-auth";
+import { DEFAULT_OG_IMAGE_ALT, DEFAULT_OG_IMAGE_URL, SITE_URL } from "@/lib/seo-config";
 
 function NotFoundComponent() {
   return (
@@ -108,12 +109,15 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       },
       { property: "og:site_name", content: "ToolNami" },
       { property: "og:locale", content: "en_US" },
+      { property: "og:url", content: `${SITE_URL}/` },
       { property: "og:title", content: "ToolNami — Fast, Free Online Tools" },
       {
         property: "og:description",
         content: "One bright, uncluttered home for the everyday tools you keep searching for.",
       },
       { property: "og:type", content: "website" },
+      { property: "og:image", content: DEFAULT_OG_IMAGE_URL },
+      { property: "og:image:alt", content: DEFAULT_OG_IMAGE_ALT },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Instgram136" },
       { name: "twitter:creator", content: "@Instgram136" },
@@ -122,6 +126,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         name: "twitter:description",
         content: "One bright, uncluttered home for the everyday tools you keep searching for.",
       },
+      { name: "twitter:image", content: DEFAULT_OG_IMAGE_URL },
+      { name: "twitter:image:alt", content: DEFAULT_OG_IMAGE_ALT },
       { name: "theme-color", content: "#2563eb" },
       { name: "google-adsense-account", content: "ca-pub-7693436223439269" },
     ],

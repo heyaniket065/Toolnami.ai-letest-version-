@@ -3,31 +3,31 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://toolnami.ai.studio/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/games</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/support</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/about</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -38,7 +38,7 @@
   </url>
   <url>
     <loc>https://toolnami.ai.studio/contact</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
@@ -49,632 +49,1190 @@
   </url>
   <url>
     <loc>https://toolnami.ai.studio/privacy-policy</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/terms</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/auth</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
-    <loc>https://toolnami.ai.studio/tools/pdf-compressor</loc>
-    <lastmod>2026-10-28</lastmod>
+    <loc>https://toolnami.ai.studio/tools?category=pdf</loc>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toolnami.ai.studio/tools?category=image</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toolnami.ai.studio/tools?category=text</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toolnami.ai.studio/tools?category=developer</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toolnami.ai.studio/tools?category=seo</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toolnami.ai.studio/tools?category=calculator</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toolnami.ai.studio/tools?category=utility</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toolnami.ai.studio/tools?category=ai</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://toolnami.ai.studio/tools/pdf-compressor</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/3d-pdf-compressor.png</image:loc>
+      <image:title>PDF Compressor — ToolNami</image:title>
+      <image:caption>Reduce PDF file size by up to 90% while keeping high visual clarity.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-merge</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/3d-pdf-merge.png</image:loc>
+      <image:title>PDF Merge — ToolNami</image:title>
+      <image:caption>Combine multiple PDF documents into a single consolidated file in seconds.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-split</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-split.png</image:loc>
+      <image:title>PDF Split — ToolNami</image:title>
+      <image:caption>Extract specific pages or divide large PDF documents into smaller individual files.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-converter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-converter.png</image:loc>
+      <image:title>PDF Converter — ToolNami</image:title>
+      <image:caption>Convert documents and images to and from PDF format with high accuracy.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-to-jpg</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-to-jpg.png</image:loc>
+      <image:title>PDF to JPG — ToolNami</image:title>
+      <image:caption>Extract PDF pages and convert them into high-resolution JPG images.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/jpg-to-pdf</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/3d-jpg-to-pdf.png</image:loc>
+      <image:title>JPG to PDF — ToolNami</image:title>
+      <image:caption>Transform multiple JPG, PNG, and WebP images into a clean, unified PDF file.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-to-word</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-to-word.png</image:loc>
+      <image:title>PDF to Word — ToolNami</image:title>
+      <image:caption>Convert PDF documents into editable Word (DOCX) files while preserving text layout.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/word-to-pdf</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/word-to-pdf.png</image:loc>
+      <image:title>Word to PDF — ToolNami</image:title>
+      <image:caption>Convert DOCX and Word documents into crisp, standardized PDF documents.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-to-text</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-to-text.png</image:loc>
+      <image:title>PDF to Text — ToolNami</image:title>
+      <image:caption>Extract clean, raw text content from any PDF document for analysis and editing.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-rotate</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-rotate.png</image:loc>
+      <image:title>PDF Rotate — ToolNami</image:title>
+      <image:caption>Rotate upside-down or sideways PDF pages by 90, 180, or 270 degrees permanently.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-unlock</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-unlock.png</image:loc>
+      <image:title>PDF Unlock — ToolNami</image:title>
+      <image:caption>Remove permissions passwords and restrictions on printing, copying, or modifying.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-protect</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-protect.png</image:loc>
+      <image:title>PDF Protect — ToolNami</image:title>
+      <image:caption>Encrypt your PDF with standard 128-bit or 256-bit AES password protection.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-watermark</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-watermark.png</image:loc>
+      <image:title>PDF Watermark — ToolNami</image:title>
+      <image:caption>Stamp custom confidential text or branding watermarks across your PDF pages.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-page-number</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-page-number.png</image:loc>
+      <image:title>PDF Page Number — ToolNami</image:title>
+      <image:caption>Insert clean, professional page numbers into headers or footers of your PDF.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pdf-organize-pages</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pdf-organize-pages.png</image:loc>
+      <image:title>PDF Organize Pages — ToolNami</image:title>
+      <image:caption>Visually reorder, delete, duplicate, or rotate individual pages in your PDF.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-compressor</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/3d-image-compressor.png</image:loc>
+      <image:title>Image Compressor — ToolNami</image:title>
+      <image:caption>Compress JPEG, PNG, and WebP images by up to 80% without visible loss.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-size-reducer</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-size-reducer.png</image:loc>
+      <image:title>Image Size Reducer in KB — ToolNami</image:title>
+      <image:caption>Reduce photo file size to exact target KB (e.g. 1MB to 200KB, 100KB, or 50KB) online.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-resizer</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-resizer.png</image:loc>
+      <image:title>Image Resizer — ToolNami</image:title>
+      <image:caption>Resize photos to exact pixel width, height, or percentage while locking aspect ratio.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-cropper</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-cropper.png</image:loc>
+      <image:title>Image Cropper — ToolNami</image:title>
+      <image:caption>Crop images with custom aspect ratios, freeform framing, and square avatars.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-converter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-converter.png</image:loc>
+      <image:title>Image Converter — ToolNami</image:title>
+      <image:caption>Convert photos across JPG, PNG, WebP, GIF, BMP, and SVG formats effortlessly.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/jpg-to-png</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/jpg-to-png.png</image:loc>
+      <image:title>JPG to PNG — ToolNami</image:title>
+      <image:caption>Convert compressed JPG files into lossless PNG format with transparency readiness.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/png-to-jpg</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/png-to-jpg.png</image:loc>
+      <image:title>PNG to JPG — ToolNami</image:title>
+      <image:caption>Convert large PNG graphics into lightweight, highly compatible JPG files.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/png-to-webp</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/png-to-webp.png</image:loc>
+      <image:title>PNG to WebP — ToolNami</image:title>
+      <image:caption>Convert PNG images to Google WebP format for modern website speed acceleration.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/webp-to-png</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/webp-to-png.png</image:loc>
+      <image:title>WebP to PNG — ToolNami</image:title>
+      <image:caption>Convert modern WebP images back into standard, universal PNG format.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-upscaler</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-upscaler.png</image:loc>
+      <image:title>Image Upscaler — ToolNami</image:title>
+      <image:caption>Enhance resolution and upscale small or pixelated images by 2x or 4x cleanly.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-background-remover</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-background-remover.png</image:loc>
+      <image:title>Background Remover — ToolNami</image:title>
+      <image:caption>Remove image backgrounds automatically to create transparent PNG cutouts.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-blur</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-blur.png</image:loc>
+      <image:title>Image Blur — ToolNami</image:title>
+      <image:caption>Apply Gaussian blur to images or censor sensitive areas like license plates and faces.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-sharpen</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-sharpen.png</image:loc>
+      <image:title>Image Sharpen — ToolNami</image:title>
+      <image:caption>Sharpen soft or slightly out-of-focus photos by boosting edge contrast.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-rotate</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-rotate.png</image:loc>
+      <image:title>Image Rotate — ToolNami</image:title>
+      <image:caption>Rotate photos by 90°, 180°, 270°, or any custom degree angle smoothly.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-flip</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-flip.png</image:loc>
+      <image:title>Image Flip — ToolNami</image:title>
+      <image:caption>Mirror photos horizontally or vertically to correct selfie angles or create symmetries.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-color-picker</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-color-picker.png</image:loc>
+      <image:title>Image Color Picker — ToolNami</image:title>
+      <image:caption>Sample any pixel color from your images and copy HEX, RGB, HSL, and CMYK codes.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/word-counter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/word-counter.png</image:loc>
+      <image:title>Word Counter — ToolNami</image:title>
+      <image:caption>Count words, characters, sentences, paragraphs, and estimated reading time live.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/character-counter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/character-counter.png</image:loc>
+      <image:title>Character Counter — ToolNami</image:title>
+      <image:caption>Check exact character count with and without spaces for social media post limits.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/case-converter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/case-converter.png</image:loc>
+      <image:title>Case Converter — ToolNami</image:title>
+      <image:caption>Convert text instantly into UPPERCASE, lowercase, Title Case, camelCase, and snake_case.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/text-cleaner</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/text-cleaner.png</image:loc>
+      <image:title>Text Cleaner — ToolNami</image:title>
+      <image:caption>Remove extra spaces, tabs, line breaks, emojis, and unwanted formatting from messy text.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/text-formatter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/text-formatter.png</image:loc>
+      <image:title>Text Formatter — ToolNami</image:title>
+      <image:caption>Beautify, indent, wrap, and format raw text, Markdown, and tabular information.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/remove-duplicate-lines</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/remove-duplicate-lines.png</image:loc>
+      <image:title>Remove Duplicate Lines — ToolNami</image:title>
+      <image:caption>Deduplicate lists, emails, keywords, and code lines while preserving original order.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/text-sorter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/text-sorter.png</image:loc>
+      <image:title>Text Sorter — ToolNami</image:title>
+      <image:caption>Sort text lists alphabetically (A-Z or Z-A), numerically, by length, or randomly.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/find-replace</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/find-replace.png</image:loc>
+      <image:title>Find &amp; Replace — ToolNami</image:title>
+      <image:caption>Search and replace words, phrases, or complex Regular Expressions across large texts.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/line-counter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/line-counter.png</image:loc>
+      <image:title>Line Counter — ToolNami</image:title>
+      <image:caption>Count total lines, empty lines, and non-empty lines with line-numbered display.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/random-text-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/random-text-generator.png</image:loc>
+      <image:title>Random Text Generator — ToolNami</image:title>
+      <image:caption>Generate custom Lorem Ipsum, mock paragraphs, words, or sentences for design mockups.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/qr-code-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/3d-qr-code-generator.png</image:loc>
+      <image:title>QR Code Generator — ToolNami</image:title>
+      <image:caption>Generate custom 2D QR codes for URLs, WiFi networks, vCards, text, and email.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/barcode-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/barcode-generator.png</image:loc>
+      <image:title>Barcode Generator — ToolNami</image:title>
+      <image:caption>Generate retail and logistics barcodes (CODE-128, EAN-13, UPC-A, ITF) online.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/password-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/password-generator.png</image:loc>
+      <image:title>Password Generator — ToolNami</image:title>
+      <image:caption>Generate ultra-secure, cryptographically random passwords with custom entropy.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/uuid-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/uuid-generator.png</image:loc>
+      <image:title>UUID Generator — ToolNami</image:title>
+      <image:caption>Generate RFC 4122 compliant Version 4 (v4) random Universally Unique Identifiers.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/json-formatter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/json-formatter.png</image:loc>
+      <image:title>JSON Formatter — ToolNami</image:title>
+      <image:caption>Beautify, validate, inspect, and fix minified JSON data with syntax highlighting.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/json-validator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/json-validator.png</image:loc>
+      <image:title>JSON Validator — ToolNami</image:title>
+      <image:caption>Validate JSON syntax according to strict RFC 8259 specs with detailed error markers.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/xml-formatter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/xml-formatter.png</image:loc>
+      <image:title>XML Formatter — ToolNami</image:title>
+      <image:caption>Format and indent raw XML, SVG, and HTML documents with consistent hierarchy.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/base64-encode</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/base64-encode.png</image:loc>
+      <image:title>Base64 Encode — ToolNami</image:title>
+      <image:caption>Encode plaintext, JSON, or binary files into standard RFC 4648 Base64 strings.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/base64-decode</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/base64-decode.png</image:loc>
+      <image:title>Base64 Decode — ToolNami</image:title>
+      <image:caption>Decode Base64 encoded strings back into human-readable plaintext or files.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/url-encoder</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/url-encoder.png</image:loc>
+      <image:title>URL Encoder — ToolNami</image:title>
+      <image:caption>Encode query parameters and special characters into percent-encoded RFC 3986 URLs.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/url-decoder</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/url-decoder.png</image:loc>
+      <image:title>URL Decoder — ToolNami</image:title>
+      <image:caption>Decode percent-encoded `%20` hex strings back into readable URL addresses.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/hash-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/hash-generator.png</image:loc>
+      <image:title>Hash Generator — ToolNami</image:title>
+      <image:caption>Compute cryptographic hashes including SHA-256, SHA-512, SHA-1, and MD5.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/html-formatter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/html-formatter.png</image:loc>
+      <image:title>HTML Formatter — ToolNami</image:title>
+      <image:caption>Format, beautify, and indent HTML markup with clean hierarchical nesting.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/css-minifier</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/css-minifier.png</image:loc>
+      <image:title>CSS Minifier — ToolNami</image:title>
+      <image:caption>Minify CSS stylesheets by stripping comments and redundant whitespace for speed.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/javascript-minifier</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/javascript-minifier.png</image:loc>
+      <image:title>JavaScript Minifier — ToolNami</image:title>
+      <image:caption>Compress JavaScript files by removing whitespace, comments, and unused tokens.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/meta-tag-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/meta-tag-generator.png</image:loc>
+      <image:title>Meta Tag Generator — ToolNami</image:title>
+      <image:caption>Generate complete SEO meta tags, OpenGraph cards, and Twitter tags for your website.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/sitemap-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/sitemap-generator.png</image:loc>
+      <image:title>Sitemap Generator — ToolNami</image:title>
+      <image:caption>Create standard XML sitemaps to help Google and Bing index all your web pages.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/robots-txt-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/robots-txt-generator.png</image:loc>
+      <image:title>Robots.txt Generator — ToolNami</image:title>
+      <image:caption>Create and customize your robots.txt file to guide search engine crawlers safely.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/keyword-density-checker</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/keyword-density-checker.png</image:loc>
+      <image:title>Keyword Density Checker — ToolNami</image:title>
+      <image:caption>Analyze text or webpage keyword frequency to prevent SEO keyword stuffing.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/open-graph-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/open-graph-generator.png</image:loc>
+      <image:title>Open Graph Generator — ToolNami</image:title>
+      <image:caption>Generate and preview Facebook, Twitter, and LinkedIn social preview cards.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/age-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/age-calculator.png</image:loc>
+      <image:title>Age Calculator — ToolNami</image:title>
+      <image:caption>Calculate exact age in years, months, days, hours, and find upcoming birthdays.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/bmi-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/bmi-calculator.png</image:loc>
+      <image:title>BMI Calculator — ToolNami</image:title>
+      <image:caption>Calculate Body Mass Index (BMI) and health category in metric or imperial units.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/percentage-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/percentage-calculator.png</image:loc>
+      <image:title>Percentage Calculator — ToolNami</image:title>
+      <image:caption>Calculate percentage increases, percentage decreases, differences, and fractions.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/emi-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/emi-calculator.png</image:loc>
+      <image:title>EMI Calculator — ToolNami</image:title>
+      <image:caption>Calculate monthly loan EMI payments, total interest, and amortization breakdown.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/gst-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/gst-calculator.png</image:loc>
+      <image:title>GST Calculator — ToolNami</image:title>
+      <image:caption>Calculate GST-inclusive and GST-exclusive amounts with standard tax slab rates.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/discount-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/discount-calculator.png</image:loc>
+      <image:title>Discount Calculator — ToolNami</image:title>
+      <image:caption>Find exact discounted prices, percentage savings, and sale bargains quickly.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/loan-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/loan-calculator.png</image:loc>
+      <image:title>Loan Calculator — ToolNami</image:title>
+      <image:caption>Estimate total borrowing costs, monthly payments, and interest across loan terms.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/investment-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/investment-calculator.png</image:loc>
+      <image:title>Investment Calculator — ToolNami</image:title>
+      <image:caption>Forecast compound interest returns, capital growth, and wealth accumulation.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/unit-converter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/unit-converter.png</image:loc>
+      <image:title>Unit Converter — ToolNami</image:title>
+      <image:caption>Convert measurements across length, weight, area, volume, temperature, and speed.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/time-converter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/time-converter.png</image:loc>
+      <image:title>Time Converter — ToolNami</image:title>
+      <image:caption>Convert times across world timezones (UTC, EST, PST, GMT, IST) with daylight savings.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/currency-converter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/currency-converter.png</image:loc>
+      <image:title>Currency Converter — ToolNami</image:title>
+      <image:caption>Convert world currencies with benchmark international exchange rates.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/random-number-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/random-number-generator.png</image:loc>
+      <image:title>Random Number Generator — ToolNami</image:title>
+      <image:caption>Generate true random numbers in any custom min-max range for raffles and games.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/dice-roller</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/dice-roller.png</image:loc>
+      <image:title>Dice Roller — ToolNami</image:title>
+      <image:caption>Roll virtual dice for tabletop RPGs, board games, and decision making (D4, D6, D20, D100).</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/color-converter</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/color-converter.png</image:loc>
+      <image:title>Color Converter — ToolNami</image:title>
+      <image:caption>Convert colors between HEX, RGB, HSL, HSV, and CMYK color spaces with live preview.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/internet-speed-test</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/internet-speed-test.png</image:loc>
+      <image:title>Internet Speed Test — ToolNami</image:title>
+      <image:caption>Test download speed, upload speed, latency (ping), and network jitter in your browser.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/ai-content-writer</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/ai-content-writer.png</image:loc>
+      <image:title>AI Content Writer — ToolNami</image:title>
+      <image:caption>Generate high-quality paragraphs, marketing copy, and articles with smart AI.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/ai-blog-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/ai-blog-generator.png</image:loc>
+      <image:title>AI Blog Generator — ToolNami</image:title>
+      <image:caption>Draft complete structured blog posts with engaging introductions, headings, and conclusions.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/ai-title-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/ai-title-generator.png</image:loc>
+      <image:title>AI Title Generator — ToolNami</image:title>
+      <image:caption>Brainstorm high-converting, click-worthy titles for YouTube videos, articles, and products.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/ai-caption-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/ai-caption-generator.png</image:loc>
+      <image:title>AI Caption Generator — ToolNami</image:title>
+      <image:caption>Create viral, engaging captions for Instagram, TikTok, LinkedIn, and Twitter.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/ai-hashtag-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/ai-hashtag-generator.png</image:loc>
+      <image:title>AI Hashtag Generator — ToolNami</image:title>
+      <image:caption>Discover trending, relevant hashtags for Instagram, YouTube Shorts, and TikTok reach.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/jpg-to-webp</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/jpg-to-webp.png</image:loc>
+      <image:title>JPG to WebP Converter — ToolNami</image:title>
+      <image:caption>Convert JPG and JPEG images to lightweight WebP format to speed up web pages.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/svg-to-png</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/svg-to-png.png</image:loc>
+      <image:title>SVG to PNG Converter — ToolNami</image:title>
+      <image:caption>Convert vector SVG graphics into high-resolution transparent PNG images.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/invoice-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/invoice-generator.png</image:loc>
+      <image:title>Free Invoice Generator — ToolNami</image:title>
+      <image:caption>Create, customize, and print professional invoices with automated tax and GST calculations.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/json-to-csv</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/json-to-csv.png</image:loc>
+      <image:title>JSON to CSV Converter — ToolNami</image:title>
+      <image:caption>Convert JSON datasets and API responses into downloadable CSV spreadsheets.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/image-watermark</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/image-watermark.png</image:loc>
+      <image:title>Image Watermark Adder — ToolNami</image:title>
+      <image:caption>Add custom text or logo watermarks to your photos to protect your intellectual property.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/pomodoro-timer</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/pomodoro-timer.png</image:loc>
+      <image:title>Pomodoro Focus Timer — ToolNami</image:title>
+      <image:caption>Boost deep work and study productivity with structured 25-minute focus intervals and timed breaks.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/stopwatch-timer</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/stopwatch-timer.png</image:loc>
+      <image:title>Stopwatch &amp; Lap Timer — ToolNami</image:title>
+      <image:caption>Measure elapsed time with millisecond precision and record unlimited split laps.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/markdown-to-html</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/markdown-to-html.png</image:loc>
+      <image:title>Markdown to HTML Converter — ToolNami</image:title>
+      <image:caption>Convert Markdown syntax into clean, semantic HTML code with real-time side-by-side output.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/csv-to-json</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/csv-to-json.png</image:loc>
+      <image:title>CSV to JSON Converter — ToolNami</image:title>
+      <image:caption>Transform comma-separated CSV spreadsheet rows into structured JSON object arrays.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/diff-checker</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/diff-checker.png</image:loc>
+      <image:title>Text Diff Checker — ToolNami</image:title>
+      <image:caption>Compare two versions of text or source code side-by-side to highlight line additions, removals, and edits.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/jwt-decoder</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/jwt-decoder.png</image:loc>
+      <image:title>JWT Token Decoder — ToolNami</image:title>
+      <image:caption>Decode JSON Web Tokens (JWT) locally to inspect header algorithms, payload claims, and timestamps.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/cron-expression-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/cron-expression-generator.png</image:loc>
+      <image:title>Cron Expression Generator — ToolNami</image:title>
+      <image:caption>Build and validate 5-field cron schedule expressions for Linux crontabs, GitHub Actions, and cloud jobs.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/compound-interest-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/compound-interest-calculator.png</image:loc>
+      <image:title>Compound Interest Calculator — ToolNami</image:title>
+      <image:caption>Calculate long-term wealth compounding across initial deposits and recurring monthly contributions.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/salary-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/salary-calculator.png</image:loc>
+      <image:title>In-Hand Salary Calculator — ToolNami</image:title>
+      <image:caption>Estimate your monthly take-home pay, provident fund deductions, and annual tax from your gross CTC.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/aspect-ratio-calculator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/aspect-ratio-calculator.png</image:loc>
+      <image:title>Aspect Ratio Calculator — ToolNami</image:title>
+      <image:caption>Calculate simplified screen and image aspect ratios (16:9, 4:3, 9:16, 1:1) from any pixel width and height.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/ai-image-generator</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/ai-image-generator.png</image:loc>
+      <image:title>AI Image Generator — ToolNami</image:title>
+      <image:caption>Generate high-resolution AI art, 3D octane renders, digital illustrations, and social banners from text prompts.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/ai-summarizer</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/ai-summarizer.png</image:loc>
+      <image:title>AI Summarizer &amp; Paraphraser — ToolNami</image:title>
+      <image:caption>Condense long articles, research papers, and meeting notes into executive bullet points, TL;DR briefs, or paraphrased prose.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/ai-code-assistant</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/ai-code-assistant.png</image:loc>
+      <image:title>AI Code Generator &amp; Explainer — ToolNami</image:title>
+      <image:caption>Generate clean code snippets, debug errors, write SQL queries, and explain complex algorithms step-by-step.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/ai-email-writer</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/ai-email-writer.png</image:loc>
+      <image:title>AI Email &amp; Cover Letter Writer — ToolNami</image:title>
+      <image:caption>Draft high-converting cold emails, client proposals, job application cover letters, and polite follow-ups in seconds.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/autocastify-youtube-automation</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/3d-autocastify.jpg</image:loc>
+      <image:title>AutoCastify — YouTube AI &amp; Auto-Uploader — ToolNami</image:title>
+      <image:caption>Currently unavailable — please try our upgraded flagship tool, Xphantor Studio, instead.</image:caption>
+    </image:image>
   </url>
   <url>
     <loc>https://toolnami.ai.studio/tools/xphantor-studio</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://toolnami.ai.studio/assets/tools/3d-xphantor-studio.jpg</image:loc>
+      <image:title>Xphantor Studio — ToolNami</image:title>
+      <image:caption>All-in-One Google Drive to YouTube Auto-Uploader, AI Metadata &amp; Bulk SEO Studio.</image:caption>
+    </image:image>
   </url>
 </urlset>

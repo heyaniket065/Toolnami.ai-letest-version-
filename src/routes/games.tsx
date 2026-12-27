@@ -15,6 +15,7 @@ import {
   type GameDefinition,
 } from "@/lib/games-data";
 import { useGamesStorage } from "@/hooks/use-games-storage";
+import { DEFAULT_OG_IMAGE_ALT, DEFAULT_OG_IMAGE_URL } from "@/lib/seo-config";
 
 export const Route = createFileRoute("/games")({
   head: () => ({
@@ -34,6 +35,19 @@ export const Route = createFileRoute("/games")({
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://toolnami.ai.studio/games" },
+      { property: "og:image", content: DEFAULT_OG_IMAGE_URL },
+      { property: "og:image:alt", content: DEFAULT_OG_IMAGE_ALT },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:site", content: "@Instgram136" },
+      { name: "twitter:creator", content: "@Instgram136" },
+      { name: "twitter:title", content: "ToolNami Arcade — 24+ Free Browser Games" },
+      {
+        name: "twitter:description",
+        content:
+          "Instant board, arcade, puzzle, and reflex games right in your browser — zero downloads, LocalStorage high scores, and mobile touch controls.",
+      },
+      { name: "twitter:image", content: DEFAULT_OG_IMAGE_URL },
+      { name: "twitter:image:alt", content: DEFAULT_OG_IMAGE_ALT },
     ],
     links: [{ rel: "canonical", href: "https://toolnami.ai.studio/games" }],
   }),

@@ -19,6 +19,7 @@ import { CategoryIcon, ToolCard, ToolCardSkeleton } from "@/components/site/tool
 import { Reveal } from "@/components/site/reveal";
 import { LiveToolCard } from "@/components/tools/live-tool-card";
 import { matchLiveTools } from "@/lib/phase1-tools";
+import { DEFAULT_OG_IMAGE_ALT, DEFAULT_OG_IMAGE_URL } from "@/lib/seo-config";
 import {
   CATEGORY_TOOL_COUNTS,
   TOOLS_PER_PAGE,
@@ -54,11 +55,11 @@ export const Route = createFileRoute("/tools/")({
   },
   head: () => ({
     meta: [
-      { title: "All 96 Online Tools Directory — ToolNami" },
+      { title: "All 102 Online Tools Directory — ToolNami" },
       {
         name: "description",
         content:
-          "Browse the full ToolNami directory of 96+ free online tools: PDF, image, text, SEO, calculators, AI, and developer utilities.",
+          "Browse the full ToolNami directory of 102+ free online tools: PDF, image, text, SEO, calculators, AI, and developer utilities.",
       },
       {
         name: "keywords",
@@ -72,21 +73,23 @@ export const Route = createFileRoute("/tools/")({
       { property: "og:site_name", content: "ToolNami" },
       { property: "og:type", content: "website" },
       { property: "og:url", content: "https://toolnami.ai.studio/tools" },
-      { property: "og:title", content: "All 96 Online Tools Directory — ToolNami" },
+      { property: "og:title", content: "All 102 Online Tools Directory — ToolNami" },
       {
         property: "og:description",
-        content: "Search and filter 96+ free online tools in one clean directory.",
+        content: "Search and filter 102+ free online tools in one clean directory.",
       },
-      { property: "og:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      { property: "og:image", content: DEFAULT_OG_IMAGE_URL },
+      { property: "og:image:alt", content: DEFAULT_OG_IMAGE_ALT },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:site", content: "@Instgram136" },
       { name: "twitter:creator", content: "@Instgram136" },
-      { name: "twitter:title", content: "All 96 Online Tools Directory — ToolNami" },
+      { name: "twitter:title", content: "All 102 Online Tools Directory — ToolNami" },
       {
         name: "twitter:description",
-        content: "Search and filter 96+ free online tools in one clean directory.",
+        content: "Search and filter 102+ free online tools in one clean directory.",
       },
-      { name: "twitter:image", content: "/assets/tools/3d-pdf-compressor.png" },
+      { name: "twitter:image", content: DEFAULT_OG_IMAGE_URL },
+      { name: "twitter:image:alt", content: DEFAULT_OG_IMAGE_ALT },
     ],
     links: [{ rel: "canonical", href: "https://toolnami.ai.studio/tools" }],
   }),

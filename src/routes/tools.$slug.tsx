@@ -18,6 +18,7 @@ import { toast } from "sonner";
 import { ToolShell } from "@/components/tools/tool-shell";
 import { toolJsonLd } from "@/lib/json-ld";
 import { getToolBySlug, COMPLETE_TOOLS, type CompleteTool } from "@/lib/complete-tools";
+import { toAbsoluteUrl } from "@/lib/seo-config";
 import type { LiveToolSlug, ToolBadge } from "@/lib/phase1-tools";
 import { Reveal } from "@/components/site/reveal";
 import { FormattedMarkdown } from "@/components/ui/formatted-markdown";
@@ -94,6 +95,7 @@ export const Route = createFileRoute("/tools/$slug")({
     if (!tool) return { meta: [{ title: "Tool Not Found — ToolNami" }] };
 
     const toolUrl = `https://toolnami.ai.studio/tools/${tool.slug}`;
+    const toolImageUrl = toAbsoluteUrl(tool.image);
 
     return {
       meta: [
@@ -107,7 +109,8 @@ export const Route = createFileRoute("/tools/$slug")({
         { property: "og:site_name", content: "ToolNami" },
         { property: "og:title", content: tool.seoTitle },
         { property: "og:description", content: tool.seoDescription },
-        { property: "og:image", content: tool.image },
+        { property: "og:image", content: toolImageUrl },
+        { property: "og:image:alt", content: `${tool.title} — ToolNami` },
         { property: "og:type", content: "website" },
         { property: "og:url", content: toolUrl },
         { name: "twitter:card", content: "summary_large_image" },
@@ -115,7 +118,8 @@ export const Route = createFileRoute("/tools/$slug")({
         { name: "twitter:creator", content: "@Instgram136" },
         { name: "twitter:title", content: tool.seoTitle },
         { name: "twitter:description", content: tool.seoDescription },
-        { name: "twitter:image", content: tool.image },
+        { name: "twitter:image", content: toolImageUrl },
+        { name: "twitter:image:alt", content: `${tool.title} — ToolNami` },
       ],
       links: [{ rel: "canonical", href: toolUrl }],
       scripts: [

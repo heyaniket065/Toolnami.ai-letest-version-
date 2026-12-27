@@ -7,6 +7,7 @@ import { ToolShell, toolJsonLd } from "@/components/tools/tool-shell";
 import { ToolProcessingState } from "@/components/tools/tool-processing-state";
 import { downloadBlob, formatBytes } from "@/lib/tool-files";
 import { findLiveTool, getDynamicUses } from "@/lib/phase1-tools";
+import { toAbsoluteUrl } from "@/lib/seo-config";
 
 const TOOL_DATA = findLiveTool("pdf-merge");
 const TITLE = TOOL_DATA.title;
@@ -24,11 +25,20 @@ export const Route = createFileRoute("/tools/pdf-merge")({
         name: "robots",
         content: "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
       },
+      { property: "og:site_name", content: "ToolNami" },
       { property: "og:type", content: "website" },
       { property: "og:url", content: URL },
       { property: "og:title", content: "Free PDF Merge — ToolNami" },
       { property: "og:description", content: DESC },
+      { property: "og:image", content: toAbsoluteUrl(TOOL_DATA.image) },
+      { property: "og:image:alt", content: `${TITLE} — ToolNami` },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:site", content: "@Instgram136" },
+      { name: "twitter:creator", content: "@Instgram136" },
+      { name: "twitter:title", content: "Free PDF Merge — ToolNami" },
+      { name: "twitter:description", content: DESC },
+      { name: "twitter:image", content: toAbsoluteUrl(TOOL_DATA.image) },
+      { name: "twitter:image:alt", content: `${TITLE} — ToolNami` },
     ],
     links: [{ rel: "canonical", href: URL }],
     scripts: [
